@@ -1,0 +1,7 @@
+[2025-08-12 16:32:15][INFO] Logging initialized. level=INFO, log_file=.\logs\tokenize_instruction_label_v4.log
+[2025-08-12 16:32:25][INFO] Loaded .\scripts\dataset\train_raw_pairs.jsonl: 237034 items
+[2025-08-12 16:32:26][INFO] Loaded .\scripts\dataset\val_raw_pairs.jsonl: 29629 items
+[2025-08-12 16:32:28][INFO] Loaded .\scripts\dataset\test_raw_pairs.jsonl: 29630 items
+[2025-08-12 16:32:28][INFO] Loaded splits in 12.04s
+[2025-08-12 16:32:28][INFO] Building train instruction corpus (workers=8)...
+[2025-08-12 16:32:29][INFO] Instruction corpus: 43082633 instructions

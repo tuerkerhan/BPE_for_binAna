@@ -1,0 +1,21 @@
+[2025-08-12 15:23:21][INFO] Logging initialized. level=DEBUG, log_file=.\logs\tokenize_lexbpe_label.log
+[2025-08-12 15:23:30][INFO] Loaded .\scripts\dataset\train_raw_pairs.jsonl: 237034 items
+[2025-08-12 15:23:31][INFO] Loaded .\scripts\dataset\val_raw_pairs.jsonl: 29629 items
+[2025-08-12 15:23:33][INFO] Loaded .\scripts\dataset\test_raw_pairs.jsonl: 29630 items
+[2025-08-12 15:23:33][INFO] Loaded splits in 11.44s
+[2025-08-12 15:23:33][INFO] Unit=lexeme_bpe | merges=[0, 10, 200, 400] | max_merge_chars=18 | min_pair_freq=2
+[2025-08-12 15:23:33][INFO] Building train lexeme corpus...
+[2025-08-12 15:27:24][INFO] Lexeme corpus size: 43082633 instructions
+[2025-08-12 15:27:24][INFO] ==== Variant m=0 ====
+[2025-08-12 15:27:24][INFO] Counting vocab on train (variant m=0)...
+[2025-08-12 15:31:45][INFO] Vocab size (m=0): 339755
+[2025-08-12 15:31:45][INFO] Encoding splits (variant m=0)...
+[2025-08-12 15:36:24][INFO] Saved .\bpe_output_v2\lexbpe_label_m0\train_encoded.jsonl (237034 pairs, 43082633 instr). OOV rate=0.00000
+[2025-08-12 15:37:05][INFO] Saved .\bpe_output_v2\lexbpe_label_m0\val_encoded.jsonl (29629 pairs, 5439282 instr). OOV rate=0.00064
+[2025-08-12 15:37:41][INFO] Saved .\bpe_output_v2\lexbpe_label_m0\test_encoded.jsonl (29630 pairs, 5445883 instr). OOV rate=0.00068
+[2025-08-12 15:37:42][INFO] Samples saved (m=0): .\bpe_output_v2\lexbpe_label_m0\samples.txt
+[2025-08-12 15:37:42][INFO] ==== Variant m=10 ====
+[2025-08-12 15:39:06][DEBUG] BPE candidate chosen: PTR + [ (freq=12817727)
+[2025-08-12 15:39:30][INFO] BPE 1/10: merge=PTR+[, changed=12817727, took=75.216s
+[2025-08-12 15:40:32][DEBUG] BPE candidate chosen: QWORD_PTR + PTR¤[ (freq=7799707)
+[2025-08-12 15:40:55][INFO] BPE 2/10: merge=QWORD_PTR+PTR¤[, changed=7799707, took=85.253s

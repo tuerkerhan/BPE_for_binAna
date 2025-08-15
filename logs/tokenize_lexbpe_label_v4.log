@@ -1,0 +1,16 @@
+[2025-08-12 16:05:40][INFO] Logging initialized. level=INFO, log_file=.\logs\tokenize_lexbpe_label_v4.log
+[2025-08-12 16:05:50][INFO] Loaded .\scripts\dataset\train_raw_pairs.jsonl: 237034 items
+[2025-08-12 16:05:50][INFO] Loaded .\scripts\dataset\val_raw_pairs.jsonl: 29629 items
+[2025-08-12 16:05:52][INFO] Loaded .\scripts\dataset\test_raw_pairs.jsonl: 29630 items
+[2025-08-12 16:05:52][INFO] Loaded splits in 11.89s
+[2025-08-12 16:05:52][INFO] Unit=lexeme_bpe | merges=[0, 10, 200, 400] | max_merge_chars=18 | min_pair_freq=2 | bpe-workers=8
+[2025-08-12 16:05:52][INFO] Building train lexeme corpus (workers=8)...
+[2025-08-12 16:05:54][INFO] Lexeme corpus: 43082633 instructions
+[2025-08-12 16:06:03][INFO] Logging initialized. level=INFO, log_file=.\logs\tokenize_lexbpe_label_v4.log
+[2025-08-12 16:06:12][INFO] Loaded .\scripts\dataset\train_raw_pairs.jsonl: 237034 items
+[2025-08-12 16:06:13][INFO] Loaded .\scripts\dataset\val_raw_pairs.jsonl: 29629 items
+[2025-08-12 16:06:15][INFO] Loaded .\scripts\dataset\test_raw_pairs.jsonl: 29630 items
+[2025-08-12 16:06:15][INFO] Loaded splits in 11.84s
+[2025-08-12 16:06:15][INFO] Unit=lexeme_bpe | merges=[0, 10, 200, 400] | max_merge_chars=18 | min_pair_freq=2 | bpe-workers=8
+[2025-08-12 16:06:15][INFO] Building train lexeme corpus (workers=8)...
+[2025-08-12 16:06:16][INFO] Lexeme corpus: 43082633 instructions

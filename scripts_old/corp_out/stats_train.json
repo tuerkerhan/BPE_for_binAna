@@ -1,0 +1,9 @@
+{
+  "label": "train",
+  "files_scanned": 200,
+  "functions_total": 200,
+  "avg_raw_len": 214.43,
+  "avg_encoded_len": 99.57,
+  "num_merges_applied": 400,
+  "vocab_size": 141249
+}

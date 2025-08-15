@@ -1,0 +1,12 @@
+[
+  "ADDR MOV",
+  "MEM MOV",
+  "CALL SYMBOL",
+  "MOV MEM",
+  "RAX MEM_MOV",
+  "MOV RDI",
+  "MEM ADDR",
+  "RAX MEM",
+  "JZ ADDR_MOV",
+  "EAX EAX"
+]

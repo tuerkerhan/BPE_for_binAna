@@ -1,0 +1,16 @@
+[2025-08-12 15:10:54][INFO] Logging initialized. level=INFO, log_file=.\logs\tokenize_instruction_label.log
+[2025-08-12 15:11:02][INFO] Loaded .\scripts\dataset\train_raw_pairs.jsonl: 237034 items
+[2025-08-12 15:11:03][INFO] Loaded .\scripts\dataset\val_raw_pairs.jsonl: 29629 items
+[2025-08-12 15:11:05][INFO] Loaded .\scripts\dataset\test_raw_pairs.jsonl: 29630 items
+[2025-08-12 15:11:05][INFO] Loaded splits in 11.23s
+[2025-08-12 15:11:05][INFO] Building train instruction corpus...
+[2025-08-12 15:14:22][INFO] Instruction corpus size: 43082633 instructions
+[2025-08-12 15:14:22][INFO] Counting vocab frequencies...
+[2025-08-12 15:14:38][INFO] Vocab built. size=2080788 (special=2)
+[2025-08-12 15:14:39][INFO] Top tokens: CALL <SYM>:3449641, MOV RDI , RAX:511442, RET:473905, XOR EAX , EAX:472927, TEST EAX , EAX:438397
+[2025-08-12 15:14:39][INFO] Encoding splits (instruction unit)...
+[2025-08-12 15:18:18][INFO] Saved .\bpe_output_v2\instruction_label\train_encoded.jsonl (237034 pairs, 43082633 instr). OOV rate=0.00000
+[2025-08-12 15:18:46][INFO] Saved .\bpe_output_v2\instruction_label\val_encoded.jsonl (29629 pairs, 5439282 instr). OOV rate=0.03262
+[2025-08-12 15:19:12][INFO] Saved .\bpe_output_v2\instruction_label\test_encoded.jsonl (29630 pairs, 5445883 instr). OOV rate=0.03366
+[2025-08-12 15:19:14][INFO] Samples saved: .\bpe_output_v2\instruction_label\samples.txt
+[2025-08-12 15:19:14][INFO] Done (instruction). Total time: 500.87s

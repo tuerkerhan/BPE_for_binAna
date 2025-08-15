@@ -1,0 +1,724 @@
+[2025-08-12 17:09:00][INFO] Logging initialized. level=INFO, log_file=.\logs\tokenize_lexbpe_label_v6.log
+[2025-08-12 17:09:10][INFO] Loaded .\scripts\dataset\train_raw_pairs.jsonl: 237034 items
+[2025-08-12 17:09:11][INFO] Loaded .\scripts\dataset\val_raw_pairs.jsonl: 29629 items
+[2025-08-12 17:09:12][INFO] Loaded .\scripts\dataset\test_raw_pairs.jsonl: 29630 items
+[2025-08-12 17:09:12][INFO] Loaded splits in 12.05s
+[2025-08-12 17:09:12][INFO] Unit=lexeme_bpe | merges=[0, 10, 200, 400] | max_merge_chars=18 | min_pair_freq=2 | bpe-workers=8
+[2025-08-12 17:09:12][INFO] Building train lexeme corpus (workers=8)...
+[2025-08-12 17:10:32][INFO] ==== Variant m=0 ====
+[2025-08-12 17:10:32][INFO] Saved merge rules JSONL: .\bpe_output_v6\lexbpe_label_m0\merges.jsonl (0 steps)
+[2025-08-12 17:10:32][INFO] Counting vocab on train (variant m=0)...
+[2025-08-12 17:14:49][INFO] Vocab size (m=0): 79283
+[2025-08-12 17:16:14][INFO] Saved .\bpe_output_v6\lexbpe_label_m0\train_encoded.jsonl (237034 pairs, 43082633 instr). OOV rate=0.000000
+[2025-08-12 17:16:28][INFO] Saved .\bpe_output_v6\lexbpe_label_m0\val_encoded.jsonl (29629 pairs, 5439282 instr). OOV rate=0.000091
+[2025-08-12 17:16:40][INFO] Saved .\bpe_output_v6\lexbpe_label_m0\test_encoded.jsonl (29630 pairs, 5445883 instr). OOV rate=0.000086
+[2025-08-12 17:16:40][INFO] Samples saved (m=0): .\bpe_output_v6\lexbpe_label_m0\samples.txt
+[2025-08-12 17:16:40][INFO] ==== Variant m=10 ====
+[2025-08-12 17:19:50][INFO] BPE 1/10: QWORD_PTR + [ -> QWORD_PTR¤[ | freq=7799707 | changed=7799707 | 156339.0 ms
+[2025-08-12 17:24:02][INFO] BPE 2/10: RBP + + -> RBP¤+ | freq=5455683 | changed=5455683 | 252849.1 ms
+[2025-08-12 17:27:19][INFO] BPE 3/10: , + QWORD_PTR¤[ -> ,¤QWORD_PTR¤[ | freq=5250409 | changed=5250409 | 196440.9 ms
+[2025-08-12 17:30:52][INFO] BPE 4/10: RBP¤+ + - -> RBP¤+¤- | freq=5169937 | changed=5169937 | 213437.8 ms
+[2025-08-12 17:34:37][INFO] BPE 5/10: ] + , -> ]¤, | freq=4965734 | changed=4965734 | 224810.6 ms
+[2025-08-12 17:38:46][INFO] BPE 6/10: DWORD_PTR + [ -> DWORD_PTR¤[ | freq=3377615 | changed=3377615 | 248876.9 ms
+[2025-08-12 17:42:38][INFO] BPE 7/10: EAX + , -> EAX¤, | freq=3265362 | changed=3265362 | 231652.4 ms
+[2025-08-12 17:46:39][INFO] BPE 8/10: , + [ -> ,¤[ | freq=2880034 | changed=2880034 | 241589.7 ms
+[2025-08-12 17:50:33][INFO] BPE 9/10: MOV + RAX -> MOV¤RAX | freq=2745200 | changed=2745200 | 233962.6 ms
+[2025-08-12 17:54:31][INFO] BPE 10/10: RSP + + -> RSP¤+ | freq=2704326 | changed=2704326 | 238257.4 ms
+[2025-08-12 17:54:31][INFO] BPE learned merges: 10
+[2025-08-12 17:54:34][INFO] Saved merge rules JSONL: .\bpe_output_v6\lexbpe_label_m10\merges.jsonl (10 steps)
+[2025-08-12 17:54:34][INFO] Counting vocab on train (variant m=10)...
+[2025-08-12 18:05:42][INFO] Vocab size (m=10): 79293
+[2025-08-12 18:08:15][INFO] Saved .\bpe_output_v6\lexbpe_label_m10\train_encoded.jsonl (237034 pairs, 43082633 instr). OOV rate=0.000000
+[2025-08-12 18:08:39][INFO] Saved .\bpe_output_v6\lexbpe_label_m10\val_encoded.jsonl (29629 pairs, 5439282 instr). OOV rate=0.000108
+[2025-08-12 18:09:00][INFO] Saved .\bpe_output_v6\lexbpe_label_m10\test_encoded.jsonl (29630 pairs, 5445883 instr). OOV rate=0.000102
+[2025-08-12 18:09:00][INFO] Samples saved (m=10): .\bpe_output_v6\lexbpe_label_m10\samples.txt
+[2025-08-12 18:09:00][INFO] ==== Variant m=200 ====
+[2025-08-12 18:14:18][INFO] BPE 1/200: QWORD_PTR + [ -> QWORD_PTR¤[ | freq=7799707 | changed=7799707 | 279615.9 ms
+[2025-08-12 18:23:59][INFO] BPE 2/200: RBP + + -> RBP¤+ | freq=5455683 | changed=5455683 | 580294.9 ms
+[2025-08-12 18:26:49][INFO] BPE 3/200: , + QWORD_PTR¤[ -> ,¤QWORD_PTR¤[ | freq=5250409 | changed=5250409 | 170351.5 ms
+[2025-08-12 18:31:19][INFO] BPE 4/200: RBP¤+ + - -> RBP¤+¤- | freq=5169937 | changed=5169937 | 269777.7 ms
+[2025-08-12 18:39:02][INFO] Logging initialized. level=INFO, log_file=.\logs\tokenize_lexbpe_label_v6.log
+[2025-08-12 18:39:02][INFO] Loaded .\scripts\dataset\train_raw_pairs.jsonl: 7904 items
+[2025-08-12 18:39:02][INFO] Loaded .\scripts\dataset\val_raw_pairs.jsonl: 988 items
+[2025-08-12 18:39:02][INFO] Loaded .\scripts\dataset\test_raw_pairs.jsonl: 989 items
+[2025-08-12 18:39:02][INFO] Loaded splits in 0.26s
+[2025-08-12 18:39:02][INFO] Unit=lexeme_bpe | merges=[0, 10, 200, 400] | max_merge_chars=12 | min_pair_freq=2 | bpe-workers=8 | ban_punct=True | max_joins=1
+[2025-08-12 18:39:02][INFO] Building train lexeme corpus (workers=8)...
+[2025-08-12 18:39:04][INFO] ==== Variant m=0 ====
+[2025-08-12 18:39:04][INFO] Saved merge rules JSONL: .\bpe_output_v6\lexbpe_label_m0\merges.jsonl (0 steps)
+[2025-08-12 18:39:04][INFO] Counting vocab on train (variant m=0)...
+[2025-08-12 18:39:13][INFO] Vocab size (m=0): 17872
+[2025-08-12 18:39:16][INFO] Saved .\bpe_output_v6\lexbpe_label_m0\train_encoded.jsonl (7904 pairs, 1413348 instr). OOV rate=0.000000
+[2025-08-12 18:48:16][INFO] Logging initialized. level=INFO, log_file=.\logs\tokenize_lexbpe_label_v6.log
+[2025-08-12 18:48:17][INFO] Loaded .\scripts\dataset\train_raw_pairs.jsonl: 7904 items
+[2025-08-12 18:48:17][INFO] Loaded .\scripts\dataset\val_raw_pairs.jsonl: 988 items
+[2025-08-12 18:48:17][INFO] Loaded .\scripts\dataset\test_raw_pairs.jsonl: 989 items
+[2025-08-12 18:48:17][INFO] Loaded splits in 0.23s
+[2025-08-12 18:48:17][INFO] Unit=lexeme_bpe | merges=[0, 10, 200, 400] | max_merge_chars=12 | min_pair_freq=2 | bpe-workers=8 | ban_punct=True | max_joins=1
+[2025-08-12 18:48:17][INFO] Building train lexeme corpus (workers=8)...
+[2025-08-12 18:48:18][INFO] ==== Variant m=0 ====
+[2025-08-12 18:48:18][INFO] Saved merge rules JSONL: .\bpe_output_v6\lexbpe_label_m0\merges.jsonl (0 steps)
+[2025-08-12 18:48:18][INFO] Counting vocab on train (variant m=0)...
+[2025-08-12 18:48:27][INFO] Vocab size (m=0): 17872
+[2025-08-12 18:48:30][INFO] Saved .\bpe_output_v6\lexbpe_label_m0\train_encoded.jsonl (7904 pairs, 1413348 instr). OOV rate=0.000000
+[2025-08-12 18:48:31][INFO] Saved .\bpe_output_v6\lexbpe_label_m0\val_encoded.jsonl (988 pairs, 168480 instr). OOV rate=0.002640
+[2025-08-12 18:48:32][INFO] Saved .\bpe_output_v6\lexbpe_label_m0\test_encoded.jsonl (989 pairs, 165527 instr). OOV rate=0.002987
+[2025-08-12 18:48:32][INFO] Samples saved (m=0): .\bpe_output_v6\lexbpe_label_m0\samples.txt
+[2025-08-12 18:48:32][INFO] ==== Variant m=10 ====
+[2025-08-12 18:48:37][INFO] BPE 1/10: MOV + RAX -> MOV¤RAX | freq=92189 | changed=92189 | 3871.5 ms
+[2025-08-12 18:48:40][INFO] BPE 2/10: MOV + RDI -> MOV¤RDI | freq=75114 | changed=75114 | 3261.0 ms
+[2025-08-12 18:48:43][INFO] BPE 3/10: MOV + EAX -> MOV¤EAX | freq=42360 | changed=42360 | 3361.1 ms
+[2025-08-12 18:48:47][INFO] BPE 4/10: MOV + RSI -> MOV¤RSI | freq=32122 | changed=32122 | 3556.2 ms
+[2025-08-12 18:48:51][INFO] BPE 5/10: MOV + RDX -> MOV¤RDX | freq=28986 | changed=28986 | 4161.8 ms
+[2025-08-12 18:48:55][INFO] BPE 6/10: MOV + EDX -> MOV¤EDX | freq=27159 | changed=27159 | 4281.9 ms
+[2025-08-12 18:48:59][INFO] BPE 7/10: MOV + ESI -> MOV¤ESI | freq=25207 | changed=25207 | 3650.8 ms
+[2025-08-12 18:49:03][INFO] BPE 8/10: MOV + RCX -> MOV¤RCX | freq=23428 | changed=23428 | 3493.2 ms
+[2025-08-12 18:49:06][INFO] BPE 9/10: LEA + RSI -> LEA¤RSI | freq=20805 | changed=20805 | 3503.2 ms
+[2025-08-12 18:49:10][INFO] BPE 10/10: LEA + RDI -> LEA¤RDI | freq=20132 | changed=20132 | 3978.6 ms
+[2025-08-12 18:49:10][INFO] BPE learned merges: 10
+[2025-08-12 18:49:10][INFO] Saved merge rules JSONL: .\bpe_output_v6\lexbpe_label_m10\merges.jsonl (10 steps)
+[2025-08-12 18:49:10][INFO] Counting vocab on train (variant m=10)...
+[2025-08-12 18:49:30][INFO] Vocab size (m=10): 17882
+[2025-08-12 18:49:34][INFO] Saved .\bpe_output_v6\lexbpe_label_m10\train_encoded.jsonl (7904 pairs, 1413348 instr). OOV rate=0.000000
+[2025-08-12 18:49:37][INFO] Saved .\bpe_output_v6\lexbpe_label_m10\val_encoded.jsonl (988 pairs, 168480 instr). OOV rate=0.002760
+[2025-08-12 18:49:39][INFO] Saved .\bpe_output_v6\lexbpe_label_m10\test_encoded.jsonl (989 pairs, 165527 instr). OOV rate=0.003129
+[2025-08-12 18:49:39][INFO] Samples saved (m=10): .\bpe_output_v6\lexbpe_label_m10\samples.txt
+[2025-08-12 18:49:39][INFO] ==== Variant m=200 ====
+[2025-08-12 18:49:44][INFO] BPE 1/200: MOV + RAX -> MOV¤RAX | freq=92189 | changed=92189 | 3912.2 ms
+[2025-08-12 18:49:48][INFO] BPE 2/200: MOV + RDI -> MOV¤RDI | freq=75114 | changed=75114 | 3813.4 ms
+[2025-08-12 18:49:51][INFO] BPE 3/200: MOV + EAX -> MOV¤EAX | freq=42360 | changed=42360 | 3425.6 ms
+[2025-08-12 18:49:55][INFO] BPE 4/200: MOV + RSI -> MOV¤RSI | freq=32122 | changed=32122 | 3660.8 ms
+[2025-08-12 18:49:59][INFO] BPE 5/200: MOV + RDX -> MOV¤RDX | freq=28986 | changed=28986 | 4006.2 ms
+[2025-08-12 18:50:03][INFO] BPE 6/200: MOV + EDX -> MOV¤EDX | freq=27159 | changed=27159 | 3895.6 ms
+[2025-08-12 18:50:07][INFO] BPE 7/200: MOV + ESI -> MOV¤ESI | freq=25207 | changed=25207 | 3705.0 ms
+[2025-08-12 18:50:11][INFO] BPE 8/200: MOV + RCX -> MOV¤RCX | freq=23428 | changed=23428 | 3950.6 ms
+[2025-08-12 18:50:14][INFO] BPE 9/200: LEA + RSI -> LEA¤RSI | freq=20805 | changed=20805 | 3632.3 ms
+[2025-08-12 18:50:18][INFO] BPE 10/200: LEA + RDI -> LEA¤RDI | freq=20132 | changed=20132 | 4132.8 ms
+[2025-08-12 18:50:22][INFO] BPE 11/200: MOV + EDI -> MOV¤EDI | freq=18217 | changed=18217 | 3548.2 ms
+[2025-08-12 18:50:25][INFO] BPE 12/200: MOV + ECX -> MOV¤ECX | freq=18136 | changed=18136 | 3545.2 ms
+[2025-08-12 18:50:29][INFO] BPE 13/200: XOR + EAX -> XOR¤EAX | freq=17501 | changed=17501 | 3377.1 ms
+[2025-08-12 18:50:33][INFO] BPE 14/200: TEST + EAX -> TEST¤EAX | freq=14540 | changed=14540 | 3821.5 ms
+[2025-08-12 18:50:36][INFO] BPE 15/200: LEA + RDX -> LEA¤RDX | freq=13870 | changed=13870 | 3260.0 ms
+[2025-08-12 18:50:39][INFO] BPE 16/200: MOVZX + EAX -> MOVZX¤EAX | freq=11153 | changed=11153 | 3397.1 ms
+[2025-08-12 18:50:43][INFO] BPE 17/200: MOV + RBP -> MOV¤RBP | freq=10871 | changed=10871 | 3416.1 ms
+[2025-08-12 18:50:46][INFO] BPE 18/200: ADD + RAX -> ADD¤RAX | freq=10803 | changed=10803 | 3765.4 ms
+[2025-08-12 18:50:50][INFO] BPE 19/200: LEA + RAX -> LEA¤RAX | freq=10670 | changed=10670 | 3239.9 ms
+[2025-08-12 18:50:53][INFO] BPE 20/200: SUB + RSP -> SUB¤RSP | freq=10594 | changed=10594 | 3127.8 ms
+[2025-08-12 18:50:56][INFO] BPE 21/200: XMMWORD + PTR -> XMMWORD¤PTR | freq=10587 | changed=10587 | 3232.9 ms
+[2025-08-12 18:51:00][INFO] BPE 22/200: MOV + RBX -> MOV¤RBX | freq=10140 | changed=10140 | 3641.3 ms
+[2025-08-12 18:51:03][INFO] BPE 23/200: MOV + BYTE_PTR -> MOV¤BYTE_PTR | freq=10075 | changed=10075 | 3041.8 ms
+[2025-08-12 18:51:06][INFO] BPE 24/200: ADD + RSP -> ADD¤RSP | freq=10017 | changed=10017 | 3455.1 ms
+[2025-08-12 18:51:10][INFO] BPE 25/200: PUSH + RBP -> PUSH¤RBP | freq=9960 | changed=9960 | 3341.0 ms
+[2025-08-12 18:51:13][INFO] BPE 26/200: CMP + EAX -> CMP¤EAX | freq=9942 | changed=9942 | 3081.8 ms
+[2025-08-12 18:51:17][INFO] BPE 27/200: TEST + RAX -> TEST¤RAX | freq=9725 | changed=9725 | 4040.7 ms
+[2025-08-12 18:51:20][INFO] BPE 28/200: LEA + RCX -> LEA¤RCX | freq=8960 | changed=8960 | 3607.3 ms
+[2025-08-12 18:51:23][INFO] BPE 29/200: POP + RBP -> POP¤RBP | freq=8353 | changed=8353 | 3158.9 ms
+[2025-08-12 18:51:27][INFO] BPE 30/200: POP + RBX -> POP¤RBX | freq=7919 | changed=7919 | 3230.9 ms
+[2025-08-12 18:51:30][INFO] BPE 31/200: PUSH + RBX -> PUSH¤RBX | freq=7385 | changed=7385 | 3659.3 ms
+[2025-08-12 18:51:34][INFO] BPE 32/200: MOV + R8D -> MOV¤R8D | freq=6541 | changed=6541 | 3270.0 ms
+[2025-08-12 18:51:37][INFO] BPE 33/200: MOV + R8 -> MOV¤R8 | freq=5577 | changed=5577 | 3680.3 ms
+[2025-08-12 18:51:41][INFO] BPE 34/200: AND + EAX -> AND¤EAX | freq=4960 | changed=4960 | 3260.0 ms
+[2025-08-12 18:51:44][INFO] BPE 35/200: CMP + RAX -> CMP¤RAX | freq=4933 | changed=4933 | 3546.2 ms
+[2025-08-12 18:51:47][INFO] BPE 36/200: TEST + AL -> TEST¤AL | freq=4602 | changed=4602 | 3151.9 ms
+[2025-08-12 18:51:50][INFO] BPE 37/200: POP + R12 -> POP¤R12 | freq=4593 | changed=4593 | 3158.9 ms
+[2025-08-12 18:51:54][INFO] BPE 38/200: MOV + R12 -> MOV¤R12 | freq=4517 | changed=4517 | 3656.3 ms
+[2025-08-12 18:51:58][INFO] BPE 39/200: POP + R14 -> POP¤R14 | freq=4500 | changed=4500 | 3499.2 ms
+[2025-08-12 18:52:01][INFO] BPE 40/200: MOVZX + EDX -> MOVZX¤EDX | freq=4428 | changed=4428 | 3074.8 ms
+[2025-08-12 18:52:04][INFO] BPE 41/200: MOV + R14 -> MOV¤R14 | freq=4426 | changed=4426 | 3208.9 ms
+[2025-08-12 18:52:07][INFO] BPE 42/200: MOV + EBX -> MOV¤EBX | freq=4309 | changed=4309 | 3064.8 ms
+[2025-08-12 18:52:10][INFO] BPE 43/200: PUSH + R12 -> PUSH¤R12 | freq=4297 | changed=4297 | 3452.1 ms
+[2025-08-12 18:52:14][INFO] BPE 44/200: PUSH + R14 -> PUSH¤R14 | freq=4275 | changed=4275 | 3183.9 ms
+[2025-08-12 18:52:17][INFO] BPE 45/200: XOR + EDX -> XOR¤EDX | freq=4203 | changed=4203 | 3069.8 ms
+[2025-08-12 18:52:20][INFO] BPE 46/200: MOV + EBP -> MOV¤EBP | freq=4181 | changed=4181 | 2953.7 ms
+[2025-08-12 18:52:23][INFO] BPE 47/200: CMP + BYTE_PTR -> CMP¤BYTE_PTR | freq=4164 | changed=4164 | 3618.3 ms
+[2025-08-12 18:52:26][INFO] BPE 48/200: MOV + R15 -> MOV¤R15 | freq=3709 | changed=3709 | 3261.5 ms
+[2025-08-12 18:52:29][INFO] BPE 49/200: MOV + WORD_PTR -> MOV¤WORD_PTR | freq=3673 | changed=3673 | 2975.7 ms
+[2025-08-12 18:52:33][INFO] BPE 50/200: MOV + AL -> MOV¤AL | freq=3500 | changed=3500 | 3212.9 ms
+[2025-08-12 18:52:36][INFO] BPE 51/200: POP + R13 -> POP¤R13 | freq=3484 | changed=3484 | 3204.9 ms
+[2025-08-12 18:52:39][INFO] BPE 52/200: MOV + R13 -> MOV¤R13 | freq=3420 | changed=3420 | 3328.0 ms
+[2025-08-12 18:52:42][INFO] BPE 53/200: ADD + EAX -> ADD¤EAX | freq=3352 | changed=3352 | 2981.7 ms
+[2025-08-12 18:52:45][INFO] BPE 54/200: POP + R15 -> POP¤R15 | freq=3348 | changed=3348 | 2970.7 ms
+[2025-08-12 18:52:48][INFO] BPE 55/200: PUSH + R13 -> PUSH¤R13 | freq=3294 | changed=3294 | 3203.9 ms
+[2025-08-12 18:52:52][INFO] BPE 56/200: PUSH + R15 -> PUSH¤R15 | freq=3258 | changed=3258 | 3378.1 ms
+[2025-08-12 18:52:55][INFO] BPE 57/200: XOR + ECX -> XOR¤ECX | freq=3197 | changed=3197 | 2957.7 ms
+[2025-08-12 18:52:58][INFO] BPE 58/200: MOV + R9D -> MOV¤R9D | freq=3123 | changed=3123 | 3071.8 ms
+[2025-08-12 18:53:01][INFO] BPE 59/200: MOVZX + ECX -> MOVZX¤ECX | freq=3037 | changed=3037 | 3012.7 ms
+[2025-08-12 18:53:04][INFO] BPE 60/200: TEST + RDI -> TEST¤RDI | freq=2996 | changed=2996 | 3471.2 ms
+[2025-08-12 18:53:07][INFO] BPE 61/200: XOR + ESI -> XOR¤ESI | freq=2948 | changed=2948 | 2997.7 ms
+[2025-08-12 18:53:10][INFO] BPE 62/200: MOV + R9 -> MOV¤R9 | freq=2803 | changed=2803 | 3163.9 ms
+[2025-08-12 18:53:13][INFO] BPE 63/200: LEA + R8 -> LEA¤R8 | freq=2784 | changed=2784 | 3130.8 ms
+[2025-08-12 18:53:17][INFO] BPE 64/200: MOV + R12D -> MOV¤R12D | freq=2706 | changed=2706 | 3543.2 ms
+[2025-08-12 18:53:20][INFO] BPE 65/200: CMP + ECX -> CMP¤ECX | freq=2362 | changed=2362 | 3170.9 ms
+[2025-08-12 18:53:23][INFO] BPE 66/200: LEA + R9 -> LEA¤R9 | freq=2350 | changed=2350 | 2930.7 ms
+[2025-08-12 18:53:26][INFO] BPE 67/200: CALL + ICU_68 -> CALL¤ICU_68 | freq=2324 | changed=2324 | 3000.7 ms
+[2025-08-12 18:53:29][INFO] BPE 68/200: MOVSXD + RDX -> MOVSXD¤RDX | freq=2318 | changed=2318 | 3250.0 ms
+[2025-08-12 18:53:32][INFO] BPE 69/200: ADD + RDX -> ADD¤RDX | freq=2317 | changed=2317 | 3020.7 ms
+[2025-08-12 18:53:35][INFO] BPE 70/200: PUSH + RAX -> PUSH¤RAX | freq=2268 | changed=2268 | 2976.7 ms
+[2025-08-12 18:53:38][INFO] BPE 71/200: SUB + RAX -> SUB¤RAX | freq=2160 | changed=2160 | 2984.7 ms
+[2025-08-12 18:53:42][INFO] BPE 72/200: CMP + EDX -> CMP¤EDX | freq=2147 | changed=2147 | 3448.1 ms
+[2025-08-12 18:53:45][INFO] BPE 73/200: SHL + RAX -> SHL¤RAX | freq=2147 | changed=2147 | 2949.7 ms
+[2025-08-12 18:53:48][INFO] BPE 74/200: CALL + FREE -> CALL¤FREE | freq=2110 | changed=2110 | 2895.6 ms
+[2025-08-12 18:53:51][INFO] BPE 75/200: CMP + AL -> CMP¤AL | freq=2106 | changed=2106 | 3050.8 ms
+[2025-08-12 18:53:54][INFO] BPE 76/200: MOV + R14D -> MOV¤R14D | freq=2102 | changed=2102 | 3478.2 ms
+[2025-08-12 18:53:57][INFO] BPE 77/200: ADD + RCX -> ADD¤RCX | freq=2070 | changed=2070 | 2919.7 ms
+[2025-08-12 18:54:00][INFO] BPE 78/200: XOR + EDI -> XOR¤EDI | freq=1977 | changed=1977 | 2898.6 ms
+[2025-08-12 18:54:03][INFO] BPE 79/200: MOV + R13D -> MOV¤R13D | freq=1922 | changed=1922 | 2978.7 ms
+[2025-08-12 18:54:06][INFO] BPE 80/200: LEA + RBX -> LEA¤RBX | freq=1859 | changed=1859 | 2818.6 ms
+[2025-08-12 18:54:09][INFO] BPE 81/200: MOV + R15D -> MOV¤R15D | freq=1816 | changed=1816 | 3316.0 ms
+[2025-08-12 18:54:12][INFO] BPE 82/200: MOVSXD + RAX -> MOVSXD¤RAX | freq=1814 | changed=1814 | 3063.3 ms
+[2025-08-12 18:54:15][INFO] BPE 83/200: CALL + FPRINTF -> CALL¤FPRINTF | freq=1812 | changed=1812 | 2882.6 ms
+[2025-08-12 18:54:18][INFO] BPE 84/200: SUB + EAX -> SUB¤EAX | freq=1797 | changed=1797 | 3115.8 ms
+[2025-08-12 18:54:22][INFO] BPE 85/200: ADD + RBX -> ADD¤RBX | freq=1750 | changed=1750 | 3747.4 ms
+[2025-08-12 18:54:25][INFO] BPE 86/200: CMP + RDX -> CMP¤RDX | freq=1721 | changed=1721 | 3140.9 ms
+[2025-08-12 18:54:28][INFO] BPE 87/200: MOVZX + ESI -> MOVZX¤ESI | freq=1636 | changed=1636 | 3036.8 ms
+[2025-08-12 18:54:31][INFO] BPE 88/200: XOR + R8D -> XOR¤R8D | freq=1613 | changed=1613 | 2975.2 ms
+[2025-08-12 18:54:35][INFO] BPE 89/200: TEST + RBX -> TEST¤RBX | freq=1562 | changed=1562 | 3488.2 ms
+[2025-08-12 18:54:38][INFO] BPE 90/200: MOVSXD + RCX -> MOVSXD¤RCX | freq=1558 | changed=1558 | 3019.7 ms
+[2025-08-12 18:54:40][INFO] BPE 91/200: OR + EAX -> OR¤EAX | freq=1534 | changed=1534 | 2871.6 ms
+[2025-08-12 18:54:43][INFO] BPE 92/200: AND + EDX -> AND¤EDX | freq=1497 | changed=1497 | 2976.7 ms
+[2025-08-12 18:54:47][INFO] BPE 93/200: XOR + EBX -> XOR¤EBX | freq=1484 | changed=1484 | 3250.0 ms
+[2025-08-12 18:55:19][INFO] Logging initialized. level=INFO, log_file=.\logs\tokenize_lexbpe_label_v6.log
+[2025-08-12 18:55:19][INFO] Loaded .\scripts\dataset\train_raw_pairs.jsonl: 7904 items
+[2025-08-12 18:55:19][INFO] Loaded .\scripts\dataset\val_raw_pairs.jsonl: 988 items
+[2025-08-12 18:55:20][INFO] Loaded .\scripts\dataset\test_raw_pairs.jsonl: 989 items
+[2025-08-12 18:55:20][INFO] Loaded splits in 0.23s
+[2025-08-12 18:55:20][INFO] Unit=lexeme_bpe | merges=[0, 10, 50] | max_merge_chars=12 | min_pair_freq=2 | bpe-workers=8 | ban_punct=True | max_joins=1
+[2025-08-12 18:55:20][INFO] Building train lexeme corpus (workers=8)...
+[2025-08-12 18:55:21][INFO] ==== Variant m=0 ====
+[2025-08-12 18:55:21][INFO] Saved merge rules JSONL: .\bpe_output_v6\lexbpe_label_m0\merges.jsonl (0 steps)
+[2025-08-12 18:55:21][INFO] Counting vocab on train (variant m=0)...
+[2025-08-12 18:55:30][INFO] Vocab size (m=0): 17872
+[2025-08-12 18:55:33][INFO] Saved .\bpe_output_v6\lexbpe_label_m0\train_encoded.jsonl (7904 pairs, 1413348 instr). OOV rate=0.000000
+[2025-08-12 18:55:34][INFO] Saved .\bpe_output_v6\lexbpe_label_m0\val_encoded.jsonl (988 pairs, 168480 instr). OOV rate=0.002640
+[2025-08-12 18:55:35][INFO] Saved .\bpe_output_v6\lexbpe_label_m0\test_encoded.jsonl (989 pairs, 165527 instr). OOV rate=0.002987
+[2025-08-12 18:55:35][INFO] Samples saved (m=0): .\bpe_output_v6\lexbpe_label_m0\samples.txt
+[2025-08-12 18:55:35][INFO] ==== Variant m=10 ====
+[2025-08-12 18:55:41][INFO] BPE 1/10: MOV + RAX -> MOV¤RAX | freq=92189 | changed=92189 | 4266.9 ms
+[2025-08-12 18:55:44][INFO] BPE 2/10: MOV + RDI -> MOV¤RDI | freq=75114 | changed=75114 | 3356.1 ms
+[2025-08-12 18:55:47][INFO] BPE 3/10: MOV + EAX -> MOV¤EAX | freq=42360 | changed=42360 | 3407.1 ms
+[2025-08-12 18:55:51][INFO] BPE 4/10: MOV + RSI -> MOV¤RSI | freq=32122 | changed=32122 | 3661.3 ms
+[2025-08-12 18:55:54][INFO] BPE 5/10: MOV + RDX -> MOV¤RDX | freq=28986 | changed=28986 | 3401.1 ms
+[2025-08-12 18:55:58][INFO] BPE 6/10: MOV + EDX -> MOV¤EDX | freq=27159 | changed=27159 | 3840.5 ms
+[2025-08-12 18:56:02][INFO] BPE 7/10: MOV + ESI -> MOV¤ESI | freq=25207 | changed=25207 | 3519.2 ms
+[2025-08-12 18:56:05][INFO] BPE 8/10: MOV + RCX -> MOV¤RCX | freq=23428 | changed=23428 | 3687.4 ms
+[2025-08-12 18:56:09][INFO] BPE 9/10: LEA + RSI -> LEA¤RSI | freq=20805 | changed=20805 | 3841.5 ms
+[2025-08-12 18:56:14][INFO] BPE 10/10: LEA + RDI -> LEA¤RDI | freq=20132 | changed=20132 | 4273.9 ms
+[2025-08-12 18:56:14][INFO] BPE learned merges: 10
+[2025-08-12 18:56:14][INFO] Saved merge rules JSONL: .\bpe_output_v6\lexbpe_label_m10\merges.jsonl (10 steps)
+[2025-08-12 18:56:14][INFO] Counting vocab on train (variant m=10)...
+[2025-08-12 18:56:33][INFO] Vocab size (m=10): 17882
+[2025-08-12 18:56:39][INFO] Saved .\bpe_output_v6\lexbpe_label_m10\train_encoded.jsonl (7904 pairs, 1413348 instr). OOV rate=0.000000
+[2025-08-12 18:56:41][INFO] Saved .\bpe_output_v6\lexbpe_label_m10\val_encoded.jsonl (988 pairs, 168480 instr). OOV rate=0.002760
+[2025-08-12 18:56:43][INFO] Saved .\bpe_output_v6\lexbpe_label_m10\test_encoded.jsonl (989 pairs, 165527 instr). OOV rate=0.003129
+[2025-08-12 18:56:43][INFO] Samples saved (m=10): .\bpe_output_v6\lexbpe_label_m10\samples.txt
+[2025-08-12 18:56:43][INFO] ==== Variant m=50 ====
+[2025-08-12 18:56:48][INFO] BPE 1/50: MOV + RAX -> MOV¤RAX | freq=92189 | changed=92189 | 3970.6 ms
+[2025-08-12 18:56:52][INFO] BPE 2/50: MOV + RDI -> MOV¤RDI | freq=75114 | changed=75114 | 4284.9 ms
+[2025-08-12 18:56:56][INFO] BPE 3/50: MOV + EAX -> MOV¤EAX | freq=42360 | changed=42360 | 3881.5 ms
+[2025-08-12 18:57:00][INFO] BPE 4/50: MOV + RSI -> MOV¤RSI | freq=32122 | changed=32122 | 3905.6 ms
+[2025-08-12 18:57:04][INFO] BPE 5/50: MOV + RDX -> MOV¤RDX | freq=28986 | changed=28986 | 3962.6 ms
+[2025-08-12 18:57:08][INFO] BPE 6/50: MOV + EDX -> MOV¤EDX | freq=27159 | changed=27159 | 4128.8 ms
+[2025-08-12 18:57:12][INFO] BPE 7/50: MOV + ESI -> MOV¤ESI | freq=25207 | changed=25207 | 3808.5 ms
+[2025-08-12 18:57:16][INFO] BPE 8/50: MOV + RCX -> MOV¤RCX | freq=23428 | changed=23428 | 3766.4 ms
+[2025-08-12 18:57:20][INFO] BPE 9/50: LEA + RSI -> LEA¤RSI | freq=20805 | changed=20805 | 3870.5 ms
+[2025-08-12 18:57:24][INFO] BPE 10/50: LEA + RDI -> LEA¤RDI | freq=20132 | changed=20132 | 4553.1 ms
+[2025-08-12 18:57:28][INFO] BPE 11/50: MOV + EDI -> MOV¤EDI | freq=18217 | changed=18217 | 4046.7 ms
+[2025-08-12 18:57:32][INFO] BPE 12/50: MOV + ECX -> MOV¤ECX | freq=18136 | changed=18136 | 3829.5 ms
+[2025-08-12 18:57:36][INFO] BPE 13/50: XOR + EAX -> XOR¤EAX | freq=17501 | changed=17501 | 4106.7 ms
+[2025-08-12 18:57:40][INFO] BPE 14/50: TEST + EAX -> TEST¤EAX | freq=14540 | changed=14540 | 4182.8 ms
+[2025-08-12 18:57:44][INFO] BPE 15/50: LEA + RDX -> LEA¤RDX | freq=13870 | changed=13870 | 3430.1 ms
+[2025-08-12 18:57:47][INFO] BPE 16/50: MOVZX + EAX -> MOVZX¤EAX | freq=11153 | changed=11153 | 3215.9 ms
+[2025-08-12 18:57:51][INFO] BPE 17/50: MOV + RBP -> MOV¤RBP | freq=10871 | changed=10871 | 3551.2 ms
+[2025-08-12 18:57:54][INFO] BPE 18/50: ADD + RAX -> ADD¤RAX | freq=10803 | changed=10803 | 3788.4 ms
+[2025-08-12 18:57:58][INFO] BPE 19/50: LEA + RAX -> LEA¤RAX | freq=10670 | changed=10670 | 3187.9 ms
+[2025-08-12 18:58:01][INFO] BPE 20/50: SUB + RSP -> SUB¤RSP | freq=10594 | changed=10594 | 3120.8 ms
+[2025-08-12 18:58:04][INFO] BPE 21/50: XMMWORD + PTR -> XMMWORD¤PTR | freq=10587 | changed=10587 | 3310.0 ms
+[2025-08-12 18:58:08][INFO] BPE 22/50: MOV + RBX -> MOV¤RBX | freq=10140 | changed=10140 | 3712.4 ms
+[2025-08-12 18:58:11][INFO] BPE 23/50: MOV + BYTE_PTR -> MOV¤BYTE_PTR | freq=10075 | changed=10075 | 3100.8 ms
+[2025-08-12 18:58:14][INFO] BPE 24/50: ADD + RSP -> ADD¤RSP | freq=10017 | changed=10017 | 3288.0 ms
+[2025-08-12 18:58:17][INFO] BPE 25/50: PUSH + RBP -> PUSH¤RBP | freq=9960 | changed=9960 | 3212.9 ms
+[2025-08-12 18:58:20][INFO] BPE 26/50: CMP + EAX -> CMP¤EAX | freq=9942 | changed=9942 | 3019.7 ms
+[2025-08-12 18:58:24][INFO] BPE 27/50: TEST + RAX -> TEST¤RAX | freq=9725 | changed=9725 | 3439.6 ms
+[2025-08-12 18:58:27][INFO] BPE 28/50: LEA + RCX -> LEA¤RCX | freq=8960 | changed=8960 | 3183.9 ms
+[2025-08-12 18:58:30][INFO] BPE 29/50: POP + RBP -> POP¤RBP | freq=8353 | changed=8353 | 3116.8 ms
+[2025-08-12 18:58:33][INFO] BPE 30/50: POP + RBX -> POP¤RBX | freq=7919 | changed=7919 | 3070.8 ms
+[2025-08-12 18:58:37][INFO] BPE 31/50: PUSH + RBX -> PUSH¤RBX | freq=7385 | changed=7385 | 3496.2 ms
+[2025-08-12 18:58:40][INFO] BPE 32/50: MOV + R8D -> MOV¤R8D | freq=6541 | changed=6541 | 3046.8 ms
+[2025-08-12 18:58:43][INFO] BPE 33/50: MOV + R8 -> MOV¤R8 | freq=5577 | changed=5577 | 3111.8 ms
+[2025-08-12 18:58:46][INFO] BPE 34/50: AND + EAX -> AND¤EAX | freq=4960 | changed=4960 | 3215.9 ms
+[2025-08-12 18:58:49][INFO] BPE 35/50: CMP + RAX -> CMP¤RAX | freq=4933 | changed=4933 | 3325.0 ms
+[2025-08-12 18:58:52][INFO] BPE 36/50: TEST + AL -> TEST¤AL | freq=4602 | changed=4602 | 3057.8 ms
+[2025-08-12 18:58:56][INFO] BPE 37/50: POP + R12 -> POP¤R12 | freq=4593 | changed=4593 | 3204.9 ms
+[2025-08-12 18:58:59][INFO] BPE 38/50: MOV + R12 -> MOV¤R12 | freq=4517 | changed=4517 | 3127.8 ms
+[2025-08-12 18:59:02][INFO] BPE 39/50: POP + R14 -> POP¤R14 | freq=4500 | changed=4500 | 3528.2 ms
+[2025-08-12 18:59:05][INFO] BPE 40/50: MOVZX + EDX -> MOVZX¤EDX | freq=4428 | changed=4428 | 2930.7 ms
+[2025-08-12 18:59:08][INFO] BPE 41/50: MOV + R14 -> MOV¤R14 | freq=4426 | changed=4426 | 3073.8 ms
+[2025-08-12 18:59:11][INFO] BPE 42/50: MOV + EBX -> MOV¤EBX | freq=4309 | changed=4309 | 3052.8 ms
+[2025-08-12 18:59:15][INFO] BPE 43/50: PUSH + R12 -> PUSH¤R12 | freq=4297 | changed=4297 | 3434.1 ms
+[2025-08-12 18:59:18][INFO] BPE 44/50: PUSH + R14 -> PUSH¤R14 | freq=4275 | changed=4275 | 3162.9 ms
+[2025-08-12 18:59:21][INFO] BPE 45/50: XOR + EDX -> XOR¤EDX | freq=4203 | changed=4203 | 3038.8 ms
+[2025-08-12 18:59:24][INFO] BPE 46/50: MOV + EBP -> MOV¤EBP | freq=4181 | changed=4181 | 3073.8 ms
+[2025-08-12 18:59:28][INFO] BPE 47/50: CMP + BYTE_PTR -> CMP¤BYTE_PTR | freq=4164 | changed=4164 | 3539.2 ms
+[2025-08-12 18:59:31][INFO] BPE 48/50: MOV + R15 -> MOV¤R15 | freq=3709 | changed=3709 | 3437.1 ms
+[2025-08-12 18:59:34][INFO] BPE 49/50: MOV + WORD_PTR -> MOV¤WORD_PTR | freq=3673 | changed=3673 | 3314.0 ms
+[2025-08-12 18:59:38][INFO] BPE 50/50: MOV + AL -> MOV¤AL | freq=3500 | changed=3500 | 3451.1 ms
+[2025-08-12 18:59:38][INFO] BPE learned merges: 50
+[2025-08-12 18:59:38][INFO] Saved merge rules JSONL: .\bpe_output_v6\lexbpe_label_m50\merges.jsonl (50 steps)
+[2025-08-12 18:59:38][INFO] Counting vocab on train (variant m=50)...
+[2025-08-12 19:00:37][INFO] Vocab size (m=50): 17921
+[2025-08-12 19:00:48][INFO] Saved .\bpe_output_v6\lexbpe_label_m50\train_encoded.jsonl (7904 pairs, 1413348 instr). OOV rate=0.000000
+[2025-08-12 19:00:56][INFO] Saved .\bpe_output_v6\lexbpe_label_m50\val_encoded.jsonl (988 pairs, 168480 instr). OOV rate=0.002873
+[2025-08-12 19:01:02][INFO] Saved .\bpe_output_v6\lexbpe_label_m50\test_encoded.jsonl (989 pairs, 165527 instr). OOV rate=0.003250
+[2025-08-12 19:01:02][INFO] Samples saved (m=50): .\bpe_output_v6\lexbpe_label_m50\samples.txt
+[2025-08-12 19:01:02][INFO] Done. Total time: 342.93s
+[2025-08-12 19:11:03][INFO] Logging initialized. level=INFO, log_file=.\logs\tokenize_lexbpe_label_v6.log
+[2025-08-12 19:11:03][INFO] Loaded .\scripts\dataset\train_raw_pairs.jsonl: 7904 items
+[2025-08-12 19:11:03][INFO] Loaded .\scripts\dataset\val_raw_pairs.jsonl: 988 items
+[2025-08-12 19:11:03][INFO] Loaded .\scripts\dataset\test_raw_pairs.jsonl: 989 items
+[2025-08-12 19:11:03][INFO] Loaded splits in 0.23s
+[2025-08-12 19:11:03][INFO] Unit=lexeme_bpe | merges=[0, 10, 50] | max_merge_chars=12 | min_pair_freq=2 | bpe-workers=8 | ban_punct=True | max_joins=1
+[2025-08-12 19:11:03][INFO] Building train lexeme corpus (workers=8)...
+[2025-08-12 19:11:05][INFO] ==== Variant m=0 ====
+[2025-08-12 19:11:05][INFO] Saved merge rules JSONL: .\bpe_output_v6\lexbpe_label_m0\merges.jsonl (0 steps)
+[2025-08-12 19:11:05][INFO] Counting vocab on train (variant m=0)...
+[2025-08-12 19:11:14][INFO] Vocab size (m=0): 17872
+[2025-08-12 19:11:17][INFO] Saved .\bpe_output_v6\lexbpe_label_m0\train_encoded.jsonl (7904 pairs, 1413348 instr). OOV rate=0.000000
+[2025-08-12 19:11:18][INFO] Saved .\bpe_output_v6\lexbpe_label_m0\val_encoded.jsonl (988 pairs, 168480 instr). OOV rate=0.002640
+[2025-08-12 19:11:19][INFO] Saved .\bpe_output_v6\lexbpe_label_m0\test_encoded.jsonl (989 pairs, 165527 instr). OOV rate=0.002987
+[2025-08-12 19:11:19][INFO] Samples saved (m=0): .\bpe_output_v6\lexbpe_label_m0\samples.txt
+[2025-08-12 19:11:20][INFO] QA report saved: .\bpe_output_v6\lexbpe_label_m0\qa_report.json | joined_ratio=0.0000 bad_punct=0 multi_join=0
+[2025-08-12 19:11:20][INFO] ==== Variant m=10 ====
+[2025-08-12 19:11:25][INFO] BPE 1/10: MOV + RAX -> MOV¤RAX | freq=92189 | changed=92189 | 4126.4 ms
+[2025-08-12 19:11:28][INFO] BPE 2/10: MOV + RDI -> MOV¤RDI | freq=75114 | changed=75114 | 3423.6 ms
+[2025-08-12 19:11:32][INFO] BPE 3/10: MOV + EAX -> MOV¤EAX | freq=42360 | changed=42360 | 3565.0 ms
+[2025-08-12 19:11:36][INFO] BPE 4/10: MOV + RSI -> MOV¤RSI | freq=32122 | changed=32122 | 3892.2 ms
+[2025-08-12 19:11:39][INFO] BPE 5/10: MOV + RDX -> MOV¤RDX | freq=28986 | changed=28986 | 3561.6 ms
+[2025-08-12 19:11:43][INFO] BPE 6/10: MOV + EDX -> MOV¤EDX | freq=27159 | changed=27159 | 3825.5 ms
+[2025-08-12 19:11:46][INFO] BPE 7/10: MOV + ESI -> MOV¤ESI | freq=25207 | changed=25207 | 3392.8 ms
+[2025-08-12 19:11:50][INFO] BPE 8/10: MOV + RCX -> MOV¤RCX | freq=23428 | changed=23428 | 3601.9 ms
+[2025-08-12 19:11:54][INFO] BPE 9/10: LEA + RSI -> LEA¤RSI | freq=20805 | changed=20805 | 3915.2 ms
+[2025-08-12 19:11:58][INFO] BPE 10/10: LEA + RDI -> LEA¤RDI | freq=20132 | changed=20132 | 4072.4 ms
+[2025-08-12 19:11:58][INFO] BPE learned merges: 10
+[2025-08-12 19:11:58][INFO] Saved merge rules JSONL: .\bpe_output_v6\lexbpe_label_m10\merges.jsonl (10 steps)
+[2025-08-12 19:11:58][INFO] Counting vocab on train (variant m=10)...
+[2025-08-12 19:12:17][INFO] Vocab size (m=10): 17882
+[2025-08-12 19:12:22][INFO] Saved .\bpe_output_v6\lexbpe_label_m10\train_encoded.jsonl (7904 pairs, 1413348 instr). OOV rate=0.000000
+[2025-08-12 19:12:24][INFO] Saved .\bpe_output_v6\lexbpe_label_m10\val_encoded.jsonl (988 pairs, 168480 instr). OOV rate=0.002760
+[2025-08-12 19:12:27][INFO] Saved .\bpe_output_v6\lexbpe_label_m10\test_encoded.jsonl (989 pairs, 165527 instr). OOV rate=0.003129
+[2025-08-12 19:12:27][INFO] Samples saved (m=10): .\bpe_output_v6\lexbpe_label_m10\samples.txt
+[2025-08-12 19:12:27][INFO] QA report saved: .\bpe_output_v6\lexbpe_label_m10\qa_report.json | joined_ratio=0.0477 bad_punct=0 multi_join=0
+[2025-08-12 19:12:27][INFO] ==== Variant m=50 ====
+[2025-08-12 19:12:31][INFO] BPE 1/50: MOV + RAX -> MOV¤RAX | freq=92189 | changed=92189 | 3491.6 ms
+[2025-08-12 19:12:35][INFO] BPE 2/50: MOV + RDI -> MOV¤RDI | freq=75114 | changed=75114 | 3794.5 ms
+[2025-08-12 19:12:39][INFO] BPE 3/50: MOV + EAX -> MOV¤EAX | freq=42360 | changed=42360 | 3542.1 ms
+[2025-08-12 19:12:42][INFO] BPE 4/50: MOV + RSI -> MOV¤RSI | freq=32122 | changed=32122 | 3319.2 ms
+[2025-08-12 19:12:45][INFO] BPE 5/50: MOV + RDX -> MOV¤RDX | freq=28986 | changed=28986 | 3420.1 ms
+[2025-08-12 19:12:49][INFO] BPE 6/50: MOV + EDX -> MOV¤EDX | freq=27159 | changed=27159 | 3638.3 ms
+[2025-08-12 19:12:52][INFO] BPE 7/50: MOV + ESI -> MOV¤ESI | freq=25207 | changed=25207 | 3370.1 ms
+[2025-08-12 19:12:56][INFO] BPE 8/50: MOV + RCX -> MOV¤RCX | freq=23428 | changed=23428 | 3246.0 ms
+[2025-08-12 19:12:59][INFO] BPE 9/50: LEA + RSI -> LEA¤RSI | freq=20805 | changed=20805 | 3201.9 ms
+[2025-08-12 19:13:03][INFO] BPE 10/50: LEA + RDI -> LEA¤RDI | freq=20132 | changed=20132 | 3715.4 ms
+[2025-08-12 19:13:06][INFO] BPE 11/50: MOV + EDI -> MOV¤EDI | freq=18217 | changed=18217 | 3258.0 ms
+[2025-08-12 19:13:09][INFO] BPE 12/50: MOV + ECX -> MOV¤ECX | freq=18136 | changed=18136 | 3140.9 ms
+[2025-08-12 19:13:12][INFO] BPE 13/50: XOR + EAX -> XOR¤EAX | freq=17501 | changed=17501 | 3304.0 ms
+[2025-08-12 19:13:16][INFO] BPE 14/50: TEST + EAX -> TEST¤EAX | freq=14540 | changed=14540 | 3569.2 ms
+[2025-08-12 19:13:19][INFO] BPE 15/50: LEA + RDX -> LEA¤RDX | freq=13870 | changed=13870 | 3164.9 ms
+[2025-08-12 19:13:22][INFO] BPE 16/50: MOVZX + EAX -> MOVZX¤EAX | freq=11153 | changed=11153 | 3210.9 ms
+[2025-08-12 19:13:25][INFO] BPE 17/50: MOV + RBP -> MOV¤RBP | freq=10871 | changed=10871 | 3200.9 ms
+[2025-08-12 19:13:29][INFO] BPE 18/50: ADD + RAX -> ADD¤RAX | freq=10803 | changed=10803 | 3537.2 ms
+[2025-08-12 19:13:32][INFO] BPE 19/50: LEA + RAX -> LEA¤RAX | freq=10670 | changed=10670 | 3180.9 ms
+[2025-08-12 19:13:35][INFO] BPE 20/50: SUB + RSP -> SUB¤RSP | freq=10594 | changed=10594 | 3257.0 ms
+[2025-08-12 19:13:38][INFO] BPE 21/50: XMMWORD + PTR -> XMMWORD¤PTR | freq=10587 | changed=10587 | 3071.8 ms
+[2025-08-12 19:13:42][INFO] BPE 22/50: MOV + RBX -> MOV¤RBX | freq=10140 | changed=10140 | 3672.3 ms
+[2025-08-12 19:13:45][INFO] BPE 23/50: MOV + BYTE_PTR -> MOV¤BYTE_PTR | freq=10075 | changed=10075 | 3070.8 ms
+[2025-08-12 19:13:48][INFO] BPE 24/50: ADD + RSP -> ADD¤RSP | freq=10017 | changed=10017 | 3200.9 ms
+[2025-08-12 19:13:52][INFO] BPE 25/50: PUSH + RBP -> PUSH¤RBP | freq=9960 | changed=9960 | 3111.4 ms
+[2025-08-12 19:13:55][INFO] BPE 26/50: CMP + EAX -> CMP¤EAX | freq=9942 | changed=9942 | 3063.8 ms
+[2025-08-12 19:13:58][INFO] BPE 27/50: TEST + RAX -> TEST¤RAX | freq=9725 | changed=9725 | 3582.3 ms
+[2025-08-12 19:14:01][INFO] BPE 28/50: LEA + RCX -> LEA¤RCX | freq=8960 | changed=8960 | 3078.8 ms
+[2025-08-12 19:14:04][INFO] BPE 29/50: POP + RBP -> POP¤RBP | freq=8353 | changed=8353 | 3024.8 ms
+[2025-08-12 19:14:08][INFO] BPE 30/50: POP + RBX -> POP¤RBX | freq=7919 | changed=7919 | 3194.4 ms
+[2025-08-12 19:14:11][INFO] BPE 31/50: PUSH + RBX -> PUSH¤RBX | freq=7385 | changed=7385 | 3400.1 ms
+[2025-08-12 19:14:14][INFO] BPE 32/50: MOV + R8D -> MOV¤R8D | freq=6541 | changed=6541 | 3023.8 ms
+[2025-08-12 19:14:17][INFO] BPE 33/50: MOV + R8 -> MOV¤R8 | freq=5577 | changed=5577 | 3017.7 ms
+[2025-08-12 19:14:20][INFO] BPE 34/50: AND + EAX -> AND¤EAX | freq=4960 | changed=4960 | 3074.8 ms
+[2025-08-12 19:14:23][INFO] BPE 35/50: CMP + RAX -> CMP¤RAX | freq=4933 | changed=4933 | 3306.0 ms
+[2025-08-12 19:14:26][INFO] BPE 36/50: TEST + AL -> TEST¤AL | freq=4602 | changed=4602 | 3032.8 ms
+[2025-08-12 19:14:30][INFO] BPE 37/50: POP + R12 -> POP¤R12 | freq=4593 | changed=4593 | 3136.9 ms
+[2025-08-12 19:14:32][INFO] BPE 38/50: MOV + R12 -> MOV¤R12 | freq=4517 | changed=4517 | 2960.7 ms
+[2025-08-12 19:14:36][INFO] BPE 39/50: POP + R14 -> POP¤R14 | freq=4500 | changed=4500 | 3378.1 ms
+[2025-08-12 19:14:39][INFO] BPE 40/50: MOVZX + EDX -> MOVZX¤EDX | freq=4428 | changed=4428 | 3004.7 ms
+[2025-08-12 19:14:42][INFO] BPE 41/50: MOV + R14 -> MOV¤R14 | freq=4426 | changed=4426 | 3053.8 ms
+[2025-08-12 19:14:45][INFO] BPE 42/50: MOV + EBX -> MOV¤EBX | freq=4309 | changed=4309 | 3026.8 ms
+[2025-08-12 19:14:48][INFO] BPE 43/50: PUSH + R12 -> PUSH¤R12 | freq=4297 | changed=4297 | 3299.0 ms
+[2025-08-12 19:14:51][INFO] BPE 44/50: PUSH + R14 -> PUSH¤R14 | freq=4275 | changed=4275 | 3114.8 ms
+[2025-08-12 19:14:54][INFO] BPE 45/50: XOR + EDX -> XOR¤EDX | freq=4203 | changed=4203 | 3016.7 ms
+[2025-08-12 19:14:57][INFO] BPE 46/50: MOV + EBP -> MOV¤EBP | freq=4181 | changed=4181 | 2956.7 ms
+[2025-08-12 19:15:01][INFO] BPE 47/50: CMP + BYTE_PTR -> CMP¤BYTE_PTR | freq=4164 | changed=4164 | 3533.2 ms
+[2025-08-12 19:15:04][INFO] BPE 48/50: MOV + R15 -> MOV¤R15 | freq=3709 | changed=3709 | 3068.8 ms
+[2025-08-12 19:15:07][INFO] BPE 49/50: MOV + WORD_PTR -> MOV¤WORD_PTR | freq=3673 | changed=3673 | 2937.7 ms
+[2025-08-12 19:15:10][INFO] BPE 50/50: MOV + AL -> MOV¤AL | freq=3500 | changed=3500 | 2968.7 ms
+[2025-08-12 19:15:10][INFO] BPE learned merges: 50
+[2025-08-12 19:15:10][INFO] Saved merge rules JSONL: .\bpe_output_v6\lexbpe_label_m50\merges.jsonl (50 steps)
+[2025-08-12 19:15:10][INFO] Counting vocab on train (variant m=50)...
+[2025-08-12 19:16:08][INFO] Vocab size (m=50): 17921
+[2025-08-12 19:16:20][INFO] Saved .\bpe_output_v6\lexbpe_label_m50\train_encoded.jsonl (7904 pairs, 1413348 instr). OOV rate=0.000000
+[2025-08-12 19:16:27][INFO] Saved .\bpe_output_v6\lexbpe_label_m50\val_encoded.jsonl (988 pairs, 168480 instr). OOV rate=0.002873
+[2025-08-12 19:16:34][INFO] Saved .\bpe_output_v6\lexbpe_label_m50\test_encoded.jsonl (989 pairs, 165527 instr). OOV rate=0.003250
+[2025-08-12 19:16:34][INFO] Samples saved (m=50): .\bpe_output_v6\lexbpe_label_m50\samples.txt
+[2025-08-12 19:16:34][INFO] QA report saved: .\bpe_output_v6\lexbpe_label_m50\qa_report.json | joined_ratio=0.0880 bad_punct=0 multi_join=0
+[2025-08-12 19:16:34][INFO] Done. Total time: 330.98s
+[2025-08-12 19:31:23][INFO] Logging initialized. level=INFO, log_file=.\logs\tokenize_lexbpe_label_v6.log
+[2025-08-12 19:31:32][INFO] Loaded .\scripts\dataset\train_raw_pairs.jsonl: 237034 items
+[2025-08-12 19:31:33][INFO] Loaded .\scripts\dataset\val_raw_pairs.jsonl: 29629 items
+[2025-08-12 19:31:35][INFO] Loaded .\scripts\dataset\test_raw_pairs.jsonl: 29630 items
+[2025-08-12 19:31:35][INFO] Loaded splits in 11.42s
+[2025-08-12 19:31:35][INFO] Unit=lexeme_bpe | merges=[0, 10, 100, 200, 400] | max_merge_chars=12 | min_pair_freq=2 | bpe-workers=8 | ban_punct=True | max_joins=1
+[2025-08-12 19:31:35][INFO] Building train lexeme corpus (workers=8)...
+[2025-08-12 19:32:48][INFO] ==== Variant m=0 ====
+[2025-08-12 19:32:48][INFO] Saved merge rules JSONL: .\bpe_output_v6\lexbpe_label_m0\merges.jsonl (0 steps)
+[2025-08-12 19:32:48][INFO] Counting vocab on train (variant m=0)...
+[2025-08-12 19:37:26][INFO] Vocab size (m=0): 79283
+[2025-08-12 19:38:56][INFO] Saved .\bpe_output_v6\lexbpe_label_m0\train_encoded.jsonl (237034 pairs, 43082633 instr). OOV rate=0.000000
+[2025-08-12 19:39:12][INFO] Saved .\bpe_output_v6\lexbpe_label_m0\val_encoded.jsonl (29629 pairs, 5439282 instr). OOV rate=0.000091
+[2025-08-12 19:39:25][INFO] Saved .\bpe_output_v6\lexbpe_label_m0\test_encoded.jsonl (29630 pairs, 5445883 instr). OOV rate=0.000086
+[2025-08-12 19:39:25][INFO] Samples saved (m=0): .\bpe_output_v6\lexbpe_label_m0\samples.txt
+[2025-08-12 19:39:26][INFO] QA report saved: .\bpe_output_v6\lexbpe_label_m0\qa_report.json | joined_ratio=0.0000 bad_punct=0 multi_join=0
+[2025-08-12 19:39:26][INFO] ==== Variant m=10 ====
+[2025-08-12 19:42:42][INFO] BPE 1/10: MOV + RAX -> MOV¤RAX | freq=2745200 | changed=2745200 | 160929.9 ms
+[2025-08-12 19:46:43][INFO] BPE 2/10: MOV + RDI -> MOV¤RDI | freq=2349280 | changed=2349280 | 240882.1 ms
+[2025-08-12 19:50:20][INFO] BPE 3/10: MOV + EAX -> MOV¤EAX | freq=1232026 | changed=1232026 | 216507.7 ms
+[2025-08-12 19:54:11][INFO] BPE 4/10: MOV + RSI -> MOV¤RSI | freq=999701 | changed=999701 | 230841.5 ms
+[2025-08-12 19:57:32][INFO] BPE 5/10: MOV + RDX -> MOV¤RDX | freq=874719 | changed=874719 | 201318.1 ms
+[2025-08-12 20:01:12][INFO] BPE 6/10: MOV + EDX -> MOV¤EDX | freq=838950 | changed=838950 | 220291.4 ms
+[2025-08-12 20:04:34][INFO] BPE 7/10: MOV + ESI -> MOV¤ESI | freq=821218 | changed=821218 | 201364.2 ms
+[2025-08-12 20:07:53][INFO] Logging initialized. level=INFO, log_file=.\logs\tokenize_lexbpe_label_v6.log
+[2025-08-12 20:08:02][INFO] Loaded .\scripts\dataset\train_raw_pairs.jsonl: 237034 items
+[2025-08-12 20:08:03][INFO] Loaded .\scripts\dataset\val_raw_pairs.jsonl: 29629 items
+[2025-08-12 20:08:05][INFO] Loaded .\scripts\dataset\test_raw_pairs.jsonl: 29630 items
+[2025-08-12 20:08:05][INFO] Loaded splits in 11.34s
+[2025-08-12 20:08:05][INFO] Unit=lexeme_bpe | merges=[0, 10, 200, 400] | max_merge_chars=12 | min_pair_freq=2 | bpe-workers=8 | ban_punct=True | max_joins=1
+[2025-08-12 20:08:05][INFO] Building train lexeme corpus (workers=8)...
+[2025-08-12 20:09:14][INFO] ==== Variant m=0 ====
+[2025-08-12 20:09:14][INFO] Saved merge rules JSONL: .\bpe_output_v6\lexbpe_label_m0\merges.jsonl (0 steps)
+[2025-08-12 20:09:14][INFO] Counting vocab on train (variant m=0)...
+[2025-08-12 20:13:35][INFO] Vocab size (m=0): 79283
+[2025-08-12 20:15:03][INFO] Saved .\bpe_output_v6\lexbpe_label_m0\train_encoded.jsonl (237034 pairs, 43082633 instr). OOV rate=0.000000
+[2025-08-12 20:15:18][INFO] Saved .\bpe_output_v6\lexbpe_label_m0\val_encoded.jsonl (29629 pairs, 5439282 instr). OOV rate=0.000091
+[2025-08-12 20:15:30][INFO] Saved .\bpe_output_v6\lexbpe_label_m0\test_encoded.jsonl (29630 pairs, 5445883 instr). OOV rate=0.000086
+[2025-08-12 20:15:30][INFO] Samples saved (m=0): .\bpe_output_v6\lexbpe_label_m0\samples.txt
+[2025-08-12 20:15:30][INFO] QA report saved: .\bpe_output_v6\lexbpe_label_m0\qa_report.json | joined_ratio=0.0000 bad_punct=0 multi_join=0
+[2025-08-12 20:15:30][INFO] ==== Variant m=10 ====
+[2025-08-12 20:18:46][INFO] BPE 1/10: MOV + RAX -> MOV¤RAX | freq=2745200 | changed=2745200 | 164025.9 ms
+[2025-08-12 20:22:53][INFO] BPE 2/10: MOV + RDI -> MOV¤RDI | freq=2349280 | changed=2349280 | 246383.9 ms
+[2025-08-12 20:26:23][INFO] BPE 3/10: MOV + EAX -> MOV¤EAX | freq=1232026 | changed=1232026 | 210963.6 ms
+[2025-08-12 20:30:18][INFO] BPE 4/10: MOV + RSI -> MOV¤RSI | freq=999701 | changed=999701 | 234697.7 ms
+[2025-08-12 20:33:29][INFO] BPE 5/10: MOV + RDX -> MOV¤RDX | freq=874719 | changed=874719 | 190648.4 ms
+[2025-08-12 20:37:45][INFO] BPE 6/10: MOV + EDX -> MOV¤EDX | freq=838950 | changed=838950 | 255689.5 ms
+[2025-08-12 20:41:01][INFO] BPE 7/10: MOV + ESI -> MOV¤ESI | freq=821218 | changed=821218 | 196488.8 ms
+[2025-08-12 20:44:42][INFO] BPE 8/10: MOV + RCX -> MOV¤RCX | freq=689058 | changed=689058 | 220614.0 ms
+[2025-08-12 20:47:56][INFO] BPE 9/10: LEA + RDI -> LEA¤RDI | freq=656887 | changed=656887 | 194300.0 ms
+[2025-08-12 20:51:40][INFO] BPE 10/10: LEA + RSI -> LEA¤RSI | freq=622181 | changed=622181 | 224015.7 ms
+[2025-08-12 20:51:40][INFO] BPE learned merges: 10
+[2025-08-12 20:51:42][INFO] Saved merge rules JSONL: .\bpe_output_v6\lexbpe_label_m10\merges.jsonl (10 steps)
+[2025-08-12 20:51:42][INFO] Counting vocab on train (variant m=10)...
+[2025-08-12 21:01:37][INFO] Vocab size (m=10): 79293
+[2025-08-12 21:04:26][INFO] Saved .\bpe_output_v6\lexbpe_label_m10\train_encoded.jsonl (237034 pairs, 43082633 instr). OOV rate=0.000000
+[2025-08-12 21:04:46][INFO] Saved .\bpe_output_v6\lexbpe_label_m10\val_encoded.jsonl (29629 pairs, 5439282 instr). OOV rate=0.000095
+[2025-08-12 21:05:05][INFO] Saved .\bpe_output_v6\lexbpe_label_m10\test_encoded.jsonl (29630 pairs, 5445883 instr). OOV rate=0.000090
+[2025-08-12 21:05:05][INFO] Samples saved (m=10): .\bpe_output_v6\lexbpe_label_m10\samples.txt
+[2025-08-12 21:05:06][INFO] QA report saved: .\bpe_output_v6\lexbpe_label_m10\qa_report.json | joined_ratio=0.0445 bad_punct=0 multi_join=0
+[2025-08-12 21:05:06][INFO] ==== Variant m=200 ====
+[2025-08-12 21:08:23][INFO] BPE 1/200: MOV + RAX -> MOV¤RAX | freq=2745200 | changed=2745200 | 166181.3 ms
+[2025-08-12 21:12:21][INFO] BPE 2/200: MOV + RDI -> MOV¤RDI | freq=2349280 | changed=2349280 | 237717.5 ms
+[2025-08-12 21:19:28][INFO] BPE 3/200: MOV + EAX -> MOV¤EAX | freq=1232026 | changed=1232026 | 426912.0 ms
+[2025-08-12 21:28:25][INFO] BPE 4/200: MOV + RSI -> MOV¤RSI | freq=999701 | changed=999701 | 537085.2 ms
+[2025-08-12 21:35:54][INFO] BPE 5/200: MOV + RDX -> MOV¤RDX | freq=874719 | changed=874719 | 449241.0 ms
+[2025-08-12 21:42:25][INFO] BPE 6/200: MOV + EDX -> MOV¤EDX | freq=838950 | changed=838950 | 390793.7 ms
+[2025-08-12 22:49:25][INFO] Logging initialized. level=INFO, log_file=.\logs\tokenize_lexbpe_label_v6.log
+[2025-08-12 22:50:58][INFO] Logging initialized. level=INFO, log_file=.\logs\tokenize_lexbpe_label_v6.log
+[2025-08-12 22:51:09][INFO] Loaded .\scripts\dataset\train_raw_pairs.jsonl: 237034 items
+[2025-08-12 22:51:10][INFO] Loaded .\scripts\dataset\val_raw_pairs.jsonl: 29629 items
+[2025-08-12 22:51:13][INFO] Loaded .\scripts\dataset\test_raw_pairs.jsonl: 29630 items
+[2025-08-12 22:51:13][INFO] Loaded splits in 14.04s
+[2025-08-12 22:51:13][INFO] Unit=lexeme_bpe | merges=[200, 400] | max_merge_chars=12 | min_pair_freq=2 | bpe-workers=8 | ban_punct=True | max_joins=1
+[2025-08-12 22:51:13][INFO] Building train lexeme corpus (workers=8)...
+[2025-08-12 22:52:04][INFO] Logging initialized. level=INFO, log_file=.\logs\tokenize_lexbpe_label_v6.log
+[2025-08-12 22:52:18][INFO] Loaded .\scripts\dataset\train_raw_pairs.jsonl: 237034 items
+[2025-08-12 22:52:19][INFO] Loaded .\scripts\dataset\val_raw_pairs.jsonl: 29629 items
+[2025-08-12 22:52:22][INFO] Loaded .\scripts\dataset\test_raw_pairs.jsonl: 29630 items
+[2025-08-12 22:52:22][INFO] Loaded splits in 17.41s
+[2025-08-12 22:52:22][INFO] Unit=lexeme_bpe | merges=[50, 200, 400] | max_merge_chars=12 | min_pair_freq=2 | bpe-workers=8 | ban_punct=True | max_joins=1
+[2025-08-12 22:52:22][INFO] Building train lexeme corpus (workers=8)...
+[2025-08-12 22:54:39][INFO] ==== Variant m=50 ====
+[2025-08-12 23:00:35][INFO] BPE 1/50: MOV + RAX -> MOV¤RAX | freq=2745200 | changed=2745200 | 253535.2 ms
+[2025-08-12 23:07:27][INFO] BPE 2/50: MOV + RDI -> MOV¤RDI | freq=2349280 | changed=2349280 | 412291.9 ms
+[2025-08-12 23:10:33][INFO] BPE 3/50: MOV + EAX -> MOV¤EAX | freq=1232026 | changed=1232026 | 186610.5 ms
+[2025-08-12 23:13:39][INFO] BPE 4/50: MOV + RSI -> MOV¤RSI | freq=999701 | changed=999701 | 185560.2 ms
+[2025-08-12 23:16:34][INFO] BPE 5/50: MOV + RDX -> MOV¤RDX | freq=874719 | changed=874719 | 175018.3 ms
+[2025-08-12 23:19:37][INFO] BPE 6/50: MOV + EDX -> MOV¤EDX | freq=838950 | changed=838950 | 182860.5 ms
+[2025-08-12 23:25:08][INFO] BPE 7/50: MOV + ESI -> MOV¤ESI | freq=821218 | changed=821218 | 331073.7 ms
+[2025-08-12 23:29:01][INFO] BPE 8/50: MOV + RCX -> MOV¤RCX | freq=689058 | changed=689058 | 233003.2 ms
+[2025-08-12 23:33:07][INFO] BPE 9/50: LEA + RDI -> LEA¤RDI | freq=656887 | changed=656887 | 245604.5 ms
+[2025-08-12 23:37:24][INFO] BPE 10/50: LEA + RSI -> LEA¤RSI | freq=622181 | changed=622181 | 257183.5 ms
+[2025-08-12 23:41:11][INFO] BPE 11/50: MOV + EDI -> MOV¤EDI | freq=575600 | changed=575600 | 227282.8 ms
+[2025-08-12 23:48:09][INFO] BPE 12/50: MOV + ECX -> MOV¤ECX | freq=572097 | changed=572097 | 418209.2 ms
+[2025-08-12 23:53:29][INFO] BPE 13/50: XOR + EAX -> XOR¤EAX | freq=503637 | changed=503637 | 319917.4 ms
+[2025-08-12 23:58:33][INFO] BPE 14/50: TEST + EAX -> TEST¤EAX | freq=447962 | changed=447962 | 303278.9 ms
+[2025-08-13 00:03:41][INFO] BPE 15/50: LEA + RDX -> LEA¤RDX | freq=432501 | changed=432501 | 308214.9 ms
+[2025-08-13 00:09:21][INFO] BPE 16/50: MOV + RBP -> MOV¤RBP | freq=327745 | changed=327745 | 340549.7 ms
+[2025-08-13 00:14:08][INFO] BPE 17/50: LEA + RAX -> LEA¤RAX | freq=326168 | changed=326168 | 286941.9 ms
+[2025-08-13 00:19:00][INFO] BPE 18/50: SUB + RSP -> SUB¤RSP | freq=318570 | changed=318570 | 292008.1 ms
+[2025-08-13 00:23:29][INFO] BPE 19/50: MOVZX + EAX -> MOVZX¤EAX | freq=311686 | changed=311686 | 268625.3 ms
+[2025-08-13 00:28:26][INFO] BPE 20/50: MOV + BYTE_PTR -> MOV¤BYTE_PTR | freq=311090 | changed=311090 | 297514.4 ms
+[2025-08-13 00:33:14][INFO] BPE 21/50: MOV + RBX -> MOV¤RBX | freq=309237 | changed=309237 | 287439.4 ms
+[2025-08-13 00:41:31][INFO] BPE 22/50: XMMWORD + PTR -> XMMWORD¤PTR | freq=305094 | changed=305094 | 497168.9 ms
+[2025-08-13 00:44:40][INFO] BPE 23/50: TEST + RAX -> TEST¤RAX | freq=303632 | changed=303632 | 188711.6 ms
+[2025-08-13 00:48:47][INFO] BPE 24/50: ADD + RSP -> ADD¤RSP | freq=302777 | changed=302777 | 246793.2 ms
+[2025-08-13 00:51:56][INFO] BPE 25/50: PUSH + RBP -> PUSH¤RBP | freq=302402 | changed=302402 | 188924.2 ms
+[2025-08-13 00:54:51][INFO] BPE 26/50: ADD + RAX -> ADD¤RAX | freq=301393 | changed=301393 | 175008.4 ms
+[2025-08-13 00:57:36][INFO] BPE 27/50: CMP + EAX -> CMP¤EAX | freq=298313 | changed=298313 | 164946.8 ms
+[2025-08-13 01:00:29][INFO] BPE 28/50: LEA + RCX -> LEA¤RCX | freq=290695 | changed=290695 | 173789.1 ms
+[2025-08-13 01:03:13][INFO] BPE 29/50: POP + RBP -> POP¤RBP | freq=253008 | changed=253008 | 163278.1 ms
+[2025-08-13 01:05:54][INFO] BPE 30/50: POP + RBX -> POP¤RBX | freq=240302 | changed=240302 | 161181.9 ms
+[2025-08-13 01:08:27][INFO] BPE 31/50: PUSH + RBX -> PUSH¤RBX | freq=225521 | changed=225521 | 153466.3 ms
+[2025-08-13 01:11:16][INFO] BPE 32/50: MOV + R8D -> MOV¤R8D | freq=212605 | changed=212605 | 169223.1 ms
+[2025-08-13 01:13:52][INFO] BPE 33/50: MOV + R8 -> MOV¤R8 | freq=180351 | changed=180351 | 155315.0 ms
+[2025-08-13 01:16:43][INFO] BPE 34/50: CMP + RAX -> CMP¤RAX | freq=149378 | changed=149378 | 170780.0 ms
+[2025-08-13 01:19:31][INFO] BPE 35/50: POP + R12 -> POP¤R12 | freq=140376 | changed=140376 | 168606.1 ms
+[2025-08-13 01:22:30][INFO] BPE 36/50: TEST + AL -> TEST¤AL | freq=139238 | changed=139238 | 179075.2 ms
+[2025-08-13 01:25:25][INFO] BPE 37/50: POP + R14 -> POP¤R14 | freq=137686 | changed=137686 | 174639.1 ms
+[2025-08-13 01:28:20][INFO] BPE 38/50: MOV + R12 -> MOV¤R12 | freq=137618 | changed=137618 | 175172.9 ms
+[2025-08-13 01:31:08][INFO] BPE 39/50: MOV + R14 -> MOV¤R14 | freq=137367 | changed=137367 | 168381.2 ms
+[2025-08-13 01:34:08][INFO] BPE 40/50: XOR + EDX -> XOR¤EDX | freq=135022 | changed=135022 | 179516.1 ms
+[2025-08-13 01:37:05][INFO] BPE 41/50: PUSH + R12 -> PUSH¤R12 | freq=131766 | changed=131766 | 176661.1 ms
+[2025-08-13 01:40:01][INFO] BPE 42/50: PUSH + R14 -> PUSH¤R14 | freq=131523 | changed=131523 | 176274.3 ms
+[2025-08-13 01:42:54][INFO] BPE 43/50: MOV + EBX -> MOV¤EBX | freq=130366 | changed=130366 | 172875.3 ms
+[2025-08-13 01:47:52][INFO] BPE 44/50: AND + EAX -> AND¤EAX | freq=129380 | changed=129380 | 298555.1 ms
+[2025-08-13 01:50:17][INFO] BPE 45/50: CMP + BYTE_PTR -> CMP¤BYTE_PTR | freq=123079 | changed=123079 | 144766.6 ms
+[2025-08-13 01:53:22][INFO] BPE 46/50: MOV + EBP -> MOV¤EBP | freq=122257 | changed=122257 | 184978.2 ms
+[2025-08-13 01:56:07][INFO] BPE 47/50: MOVZX + EDX -> MOVZX¤EDX | freq=119517 | changed=119517 | 164575.4 ms
+[2025-08-13 01:59:01][INFO] BPE 48/50: MOV + AL -> MOV¤AL | freq=112608 | changed=112608 | 174156.3 ms
+[2025-08-13 02:01:54][INFO] BPE 49/50: MOV + R15 -> MOV¤R15 | freq=111435 | changed=111435 | 173434.9 ms
+[2025-08-13 02:04:45][INFO] BPE 50/50: POP + R13 -> POP¤R13 | freq=105981 | changed=105981 | 170688.1 ms
+[2025-08-13 02:04:45][INFO] BPE learned merges: 50
+[2025-08-13 02:04:48][INFO] Saved merge rules JSONL: .\bpe_output_v6\lexbpe_label_m50\merges.jsonl (50 steps)
+[2025-08-13 02:04:48][INFO] Counting vocab on train (variant m=50)...
+[2025-08-13 02:36:09][INFO] Vocab size (m=50): 79332
+[2025-08-13 02:42:27][INFO] Saved .\bpe_output_v6\lexbpe_label_m50\train_encoded.jsonl (237034 pairs, 43082633 instr). OOV rate=0.000000
+[2025-08-13 02:43:18][INFO] Saved .\bpe_output_v6\lexbpe_label_m50\val_encoded.jsonl (29629 pairs, 5439282 instr). OOV rate=0.000099
+[2025-08-13 02:44:07][INFO] Saved .\bpe_output_v6\lexbpe_label_m50\test_encoded.jsonl (29630 pairs, 5445883 instr). OOV rate=0.000093
+[2025-08-13 02:44:07][INFO] Samples saved (m=50): .\bpe_output_v6\lexbpe_label_m50\samples.txt
+[2025-08-13 02:44:08][INFO] QA report saved: .\bpe_output_v6\lexbpe_label_m50\qa_report.json | joined_ratio=0.0848 bad_punct=0 multi_join=0
+[2025-08-13 02:44:08][INFO] ==== Variant m=200 ====
+[2025-08-13 02:50:35][INFO] BPE 1/200: MOV + RAX -> MOV¤RAX | freq=2745200 | changed=2745200 | 339689.2 ms
+[2025-08-13 02:53:17][INFO] BPE 2/200: MOV + RDI -> MOV¤RDI | freq=2349280 | changed=2349280 | 162528.4 ms
+[2025-08-13 02:57:24][INFO] BPE 3/200: MOV + EAX -> MOV¤EAX | freq=1232026 | changed=1232026 | 246323.0 ms
+[2025-08-13 03:00:53][INFO] BPE 4/200: MOV + RSI -> MOV¤RSI | freq=999701 | changed=999701 | 209416.1 ms
+[2025-08-13 03:04:17][INFO] BPE 5/200: MOV + RDX -> MOV¤RDX | freq=874719 | changed=874719 | 203963.0 ms
+[2025-08-13 03:08:05][INFO] BPE 6/200: MOV + EDX -> MOV¤EDX | freq=838950 | changed=838950 | 227661.0 ms
+[2025-08-13 03:11:36][INFO] BPE 7/200: MOV + ESI -> MOV¤ESI | freq=821218 | changed=821218 | 211119.9 ms
+[2025-08-13 03:15:15][INFO] BPE 8/200: MOV + RCX -> MOV¤RCX | freq=689058 | changed=689058 | 219603.4 ms
+[2025-08-13 03:18:39][INFO] BPE 9/200: LEA + RDI -> LEA¤RDI | freq=656887 | changed=656887 | 203176.0 ms
+[2025-08-13 03:22:07][INFO] BPE 10/200: LEA + RSI -> LEA¤RSI | freq=622181 | changed=622181 | 207867.5 ms
+[2025-08-13 03:25:24][INFO] BPE 11/200: MOV + EDI -> MOV¤EDI | freq=575600 | changed=575600 | 197097.1 ms
+[2025-08-13 03:28:45][INFO] BPE 12/200: MOV + ECX -> MOV¤ECX | freq=572097 | changed=572097 | 201088.1 ms
+[2025-08-13 03:32:07][INFO] BPE 13/200: XOR + EAX -> XOR¤EAX | freq=503637 | changed=503637 | 201946.9 ms
+[2025-08-13 03:35:24][INFO] BPE 14/200: TEST + EAX -> TEST¤EAX | freq=447962 | changed=447962 | 197696.0 ms
+[2025-08-13 03:38:35][INFO] BPE 15/200: LEA + RDX -> LEA¤RDX | freq=432501 | changed=432501 | 190848.1 ms
+[2025-08-13 03:41:47][INFO] BPE 16/200: MOV + RBP -> MOV¤RBP | freq=327745 | changed=327745 | 191546.4 ms
+[2025-08-13 03:44:53][INFO] BPE 17/200: LEA + RAX -> LEA¤RAX | freq=326168 | changed=326168 | 186639.9 ms
+[2025-08-13 03:47:59][INFO] BPE 18/200: SUB + RSP -> SUB¤RSP | freq=318570 | changed=318570 | 185999.1 ms
+[2025-08-13 03:51:19][INFO] BPE 19/200: MOVZX + EAX -> MOVZX¤EAX | freq=311686 | changed=311686 | 199560.0 ms
+[2025-08-13 03:54:46][INFO] BPE 20/200: MOV + BYTE_PTR -> MOV¤BYTE_PTR | freq=311090 | changed=311090 | 207049.1 ms
+[2025-08-13 03:57:55][INFO] BPE 21/200: MOV + RBX -> MOV¤RBX | freq=309237 | changed=309237 | 189386.5 ms
+[2025-08-13 04:01:13][INFO] BPE 22/200: XMMWORD + PTR -> XMMWORD¤PTR | freq=305094 | changed=305094 | 197858.7 ms
+[2025-08-13 04:06:54][INFO] BPE 23/200: TEST + RAX -> TEST¤RAX | freq=303632 | changed=303632 | 340155.5 ms
+[2025-08-13 04:09:16][INFO] BPE 24/200: ADD + RSP -> ADD¤RSP | freq=302777 | changed=302777 | 142133.0 ms
+[2025-08-13 04:12:35][INFO] BPE 25/200: PUSH + RBP -> PUSH¤RBP | freq=302402 | changed=302402 | 199128.1 ms
+[2025-08-13 04:15:40][INFO] BPE 26/200: ADD + RAX -> ADD¤RAX | freq=301393 | changed=301393 | 185480.0 ms
+[2025-08-13 04:18:45][INFO] BPE 27/200: CMP + EAX -> CMP¤EAX | freq=298313 | changed=298313 | 185043.1 ms
+[2025-08-13 04:22:02][INFO] BPE 28/200: LEA + RCX -> LEA¤RCX | freq=290695 | changed=290695 | 196715.0 ms
+[2025-08-13 04:25:01][INFO] BPE 29/200: POP + RBP -> POP¤RBP | freq=253008 | changed=253008 | 179255.3 ms
+[2025-08-13 04:28:05][INFO] BPE 30/200: POP + RBX -> POP¤RBX | freq=240302 | changed=240302 | 183491.9 ms
+[2025-08-13 04:31:08][INFO] BPE 31/200: PUSH + RBX -> PUSH¤RBX | freq=225521 | changed=225521 | 183062.2 ms
+[2025-08-13 04:34:13][INFO] BPE 32/200: MOV + R8D -> MOV¤R8D | freq=212605 | changed=212605 | 184725.3 ms
+[2025-08-13 04:37:28][INFO] BPE 33/200: MOV + R8 -> MOV¤R8 | freq=180351 | changed=180351 | 195211.3 ms
+[2025-08-13 04:40:26][INFO] BPE 34/200: CMP + RAX -> CMP¤RAX | freq=149378 | changed=149378 | 178128.4 ms
+[2025-08-13 04:43:38][INFO] BPE 35/200: POP + R12 -> POP¤R12 | freq=140376 | changed=140376 | 192045.9 ms
+[2025-08-13 04:46:44][INFO] BPE 36/200: TEST + AL -> TEST¤AL | freq=139238 | changed=139238 | 186307.3 ms
+[2025-08-13 04:49:49][INFO] BPE 37/200: POP + R14 -> POP¤R14 | freq=137686 | changed=137686 | 184545.9 ms
+[2025-08-13 04:52:50][INFO] BPE 38/200: MOV + R12 -> MOV¤R12 | freq=137618 | changed=137618 | 180675.2 ms
+[2025-08-13 04:55:48][INFO] BPE 39/200: MOV + R14 -> MOV¤R14 | freq=137367 | changed=137367 | 178083.0 ms
+[2025-08-13 04:58:49][INFO] BPE 40/200: XOR + EDX -> XOR¤EDX | freq=135022 | changed=135022 | 181833.0 ms
+[2025-08-13 05:01:49][INFO] BPE 41/200: PUSH + R12 -> PUSH¤R12 | freq=131766 | changed=131766 | 179601.1 ms
+[2025-08-13 05:04:45][INFO] BPE 42/200: PUSH + R14 -> PUSH¤R14 | freq=131523 | changed=131523 | 176033.3 ms
+[2025-08-13 05:07:41][INFO] BPE 43/200: MOV + EBX -> MOV¤EBX | freq=130366 | changed=130366 | 176217.0 ms
+[2025-08-13 05:10:39][INFO] BPE 44/200: AND + EAX -> AND¤EAX | freq=129380 | changed=129380 | 177497.8 ms
+[2025-08-13 05:15:44][INFO] BPE 45/200: CMP + BYTE_PTR -> CMP¤BYTE_PTR | freq=123079 | changed=123079 | 305384.5 ms
+[2025-08-13 05:18:07][INFO] BPE 46/200: MOV + EBP -> MOV¤EBP | freq=122257 | changed=122257 | 142752.2 ms
+[2025-08-13 05:21:15][INFO] BPE 47/200: MOVZX + EDX -> MOVZX¤EDX | freq=119517 | changed=119517 | 187574.3 ms
+[2025-08-13 05:24:15][INFO] BPE 48/200: MOV + AL -> MOV¤AL | freq=112608 | changed=112608 | 180104.1 ms
+[2025-08-13 05:27:02][INFO] BPE 49/200: MOV + R15 -> MOV¤R15 | freq=111435 | changed=111435 | 167755.8 ms
+[2025-08-13 05:30:00][INFO] BPE 50/200: POP + R13 -> POP¤R13 | freq=105981 | changed=105981 | 177491.3 ms
+[2025-08-13 05:32:53][INFO] BPE 51/200: MOV + R13 -> MOV¤R13 | freq=105780 | changed=105780 | 172959.0 ms
+[2025-08-13 05:35:49][INFO] BPE 52/200: POP + R15 -> POP¤R15 | freq=103566 | changed=103566 | 176252.1 ms
+[2025-08-13 05:38:38][INFO] BPE 53/200: PUSH + R13 -> PUSH¤R13 | freq=101022 | changed=101022 | 168420.1 ms
+[2025-08-13 05:41:36][INFO] BPE 54/200: PUSH + R15 -> PUSH¤R15 | freq=100594 | changed=100594 | 178790.3 ms
+[2025-08-13 05:44:32][INFO] BPE 55/200: XOR + ESI -> XOR¤ESI | freq=99653 | changed=99653 | 175660.9 ms
+[2025-08-13 05:47:42][INFO] BPE 56/200: XOR + ECX -> XOR¤ECX | freq=98876 | changed=98876 | 190381.6 ms
+[2025-08-13 05:50:30][INFO] BPE 57/200: MOV + WORD_PTR -> MOV¤WORD_PTR | freq=95847 | changed=95847 | 167394.7 ms
+[2025-08-13 05:53:42][INFO] BPE 58/200: MOV + R9 -> MOV¤R9 | freq=92348 | changed=92348 | 192482.2 ms
+[2025-08-13 05:56:36][INFO] BPE 59/200: MOV + R9D -> MOV¤R9D | freq=91668 | changed=91668 | 173744.1 ms
+[2025-08-13 05:59:37][INFO] BPE 60/200: ADD + EAX -> ADD¤EAX | freq=90891 | changed=90891 | 180899.8 ms
+[2025-08-13 06:02:28][INFO] BPE 61/200: LEA + R8 -> LEA¤R8 | freq=88557 | changed=88557 | 171017.3 ms
+[2025-08-13 06:05:22][INFO] BPE 62/200: MOVZX + ECX -> MOVZX¤ECX | freq=87056 | changed=87056 | 174424.9 ms
+[2025-08-13 06:08:07][INFO] BPE 63/200: LEA + R9 -> LEA¤R9 | freq=84483 | changed=84483 | 164170.5 ms
+[2025-08-13 06:11:12][INFO] BPE 64/200: TEST + RDI -> TEST¤RDI | freq=81929 | changed=81929 | 185769.8 ms
+[2025-08-13 06:14:05][INFO] BPE 65/200: MOV + R12D -> MOV¤R12D | freq=76209 | changed=76209 | 172259.0 ms
+[2025-08-13 06:17:05][INFO] BPE 66/200: SUB + RAX -> SUB¤RAX | freq=72448 | changed=72448 | 180120.1 ms
+[2025-08-13 06:21:23][INFO] BPE 67/200: PUSH + RAX -> PUSH¤RAX | freq=71710 | changed=71710 | 257702.8 ms
+[2025-08-13 06:26:56][INFO] BPE 68/200: CALL + FREE -> CALL¤FREE | freq=71524 | changed=71524 | 333402.4 ms
+[2025-08-13 06:29:12][INFO] BPE 69/200: CMP + ECX -> CMP¤ECX | freq=70900 | changed=70900 | 136465.8 ms
+[2025-08-13 06:32:33][INFO] BPE 70/200: ADD + RDX -> ADD¤RDX | freq=70749 | changed=70749 | 200115.1 ms
+[2025-08-13 06:35:32][INFO] BPE 71/200: MOVSXD + RDX -> MOVSXD¤RDX | freq=70172 | changed=70172 | 179782.1 ms
+[2025-08-13 06:38:25][INFO] BPE 72/200: CMP + AL -> CMP¤AL | freq=66319 | changed=66319 | 172660.8 ms
+[2025-08-13 06:41:17][INFO] BPE 73/200: CALL + ICU_68 -> CALL¤ICU_68 | freq=65999 | changed=65999 | 171625.4 ms
+[2025-08-13 06:44:19][INFO] BPE 74/200: ADD + RCX -> ADD¤RCX | freq=64606 | changed=64606 | 182834.7 ms
+[2025-08-13 06:47:11][INFO] BPE 75/200: SHL + RAX -> SHL¤RAX | freq=62829 | changed=62829 | 171941.4 ms
+[2025-08-13 06:49:55][INFO] BPE 76/200: CALL + FPRINTF -> CALL¤FPRINTF | freq=62246 | changed=62246 | 163827.1 ms
+[2025-08-13 06:52:43][INFO] BPE 77/200: XOR + EDI -> XOR¤EDI | freq=60502 | changed=60502 | 167599.1 ms
+[2025-08-13 06:55:31][INFO] BPE 78/200: MOV + R14D -> MOV¤R14D | freq=60454 | changed=60454 | 168233.7 ms
+[2025-08-13 06:58:03][INFO] BPE 79/200: XOR + R8D -> XOR¤R8D | freq=58193 | changed=58193 | 151461.5 ms
+[2025-08-13 07:00:48][INFO] BPE 80/200: CMP + EDX -> CMP¤EDX | freq=57798 | changed=57798 | 165297.1 ms
+[2025-08-13 07:03:32][INFO] BPE 81/200: MOV + R13D -> MOV¤R13D | freq=57016 | changed=57016 | 163666.1 ms
+[2025-08-13 07:06:25][INFO] BPE 82/200: LEA + RBX -> LEA¤RBX | freq=56702 | changed=56702 | 173636.2 ms
+[2025-08-13 07:09:09][INFO] BPE 83/200: ADD + RBX -> ADD¤RBX | freq=56654 | changed=56654 | 163946.5 ms
+[2025-08-13 07:11:56][INFO] BPE 84/200: SUB + EAX -> SUB¤EAX | freq=55364 | changed=55364 | 166825.9 ms
+[2025-08-13 07:14:54][INFO] BPE 85/200: MOVSXD + RAX -> MOVSXD¤RAX | freq=55229 | changed=55229 | 177761.5 ms
+[2025-08-13 07:17:49][INFO] BPE 86/200: MOV + R15D -> MOV¤R15D | freq=54909 | changed=54909 | 175497.0 ms
+[2025-08-13 07:20:33][INFO] BPE 87/200: TEST + RBX -> TEST¤RBX | freq=49178 | changed=49178 | 163669.7 ms
+[2025-08-13 07:23:23][INFO] BPE 88/200: MOVZX + ESI -> MOVZX¤ESI | freq=48751 | changed=48751 | 170077.0 ms
+[2025-08-13 07:26:43][INFO] BPE 89/200: XOR + EBX -> XOR¤EBX | freq=46829 | changed=46829 | 200439.9 ms
+[2025-08-13 07:32:51][INFO] BPE 90/200: CMP + RDX -> CMP¤RDX | freq=46046 | changed=46046 | 367439.9 ms
+[2025-08-13 07:35:07][INFO] BPE 91/200: LEA + RBP -> LEA¤RBP | freq=45904 | changed=45904 | 135959.2 ms
+[2025-08-13 07:38:52][INFO] BPE 92/200: CALL + PRINTF -> CALL¤PRINTF | freq=44003 | changed=44003 | 224755.0 ms
+[2025-08-13 07:41:41][INFO] BPE 93/200: MOVSXD + RCX -> MOVSXD¤RCX | freq=43703 | changed=43703 | 169223.9 ms
+[2025-08-13 07:44:53][INFO] BPE 94/200: CMP + RCX -> CMP¤RCX | freq=43475 | changed=43475 | 191815.4 ms
+[2025-08-13 07:47:46][INFO] BPE 95/200: NOP + WORD_PTR -> NOP¤WORD_PTR | freq=42240 | changed=42240 | 173704.0 ms
+[2025-08-13 07:50:35][INFO] BPE 96/200: XOR + EBP -> XOR¤EBP | freq=41474 | changed=41474 | 168561.1 ms
+[2025-08-13 07:53:17][INFO] BPE 97/200: TEST + RSI -> TEST¤RSI | freq=40727 | changed=40727 | 162199.2 ms
+[2025-08-13 07:55:58][INFO] BPE 98/200: CALL + STRCMP -> CALL¤STRCMP | freq=40239 | changed=40239 | 161206.7 ms
+[2025-08-13 07:58:45][INFO] BPE 99/200: LEA + EAX -> LEA¤EAX | freq=38560 | changed=38560 | 166854.1 ms
+[2025-08-13 08:01:43][INFO] BPE 100/200: LEA + R12 -> LEA¤R12 | freq=37939 | changed=37939 | 178166.2 ms
+[2025-08-13 08:04:36][INFO] BPE 101/200: CALL + STRLEN -> CALL¤STRLEN | freq=37707 | changed=37707 | 172394.1 ms
+[2025-08-13 08:07:24][INFO] BPE 102/200: ADD + RDI -> ADD¤RDI | freq=37653 | changed=37653 | 168595.0 ms
+[2025-08-13 08:10:13][INFO] BPE 103/200: LEA + EDX -> LEA¤EDX | freq=36641 | changed=36641 | 168318.8 ms
+[2025-08-13 08:13:18][INFO] BPE 104/200: CMP + RBX -> CMP¤RBX | freq=36174 | changed=36174 | 185495.0 ms
+[2025-08-13 08:16:01][INFO] BPE 105/200: ADD + RSI -> ADD¤RSI | freq=35529 | changed=35529 | 163127.3 ms
+[2025-08-13 08:18:49][INFO] BPE 106/200: AND + ECX -> AND¤ECX | freq=35209 | changed=35209 | 167363.0 ms
+[2025-08-13 08:21:41][INFO] BPE 107/200: ADD + ECX -> ADD¤ECX | freq=35151 | changed=35151 | 172235.2 ms
+[2025-08-13 08:24:33][INFO] BPE 108/200: LEA + R14 -> LEA¤R14 | freq=35122 | changed=35122 | 172310.9 ms
+[2025-08-13 08:27:18][INFO] BPE 109/200: AND + EDX -> AND¤EDX | freq=35020 | changed=35020 | 164328.3 ms
+[2025-08-13 08:30:04][INFO] BPE 110/200: OR + EAX -> OR¤EAX | freq=34834 | changed=34834 | 165951.9 ms
+[2025-08-13 08:32:49][INFO] BPE 111/200: MOV + R10 -> MOV¤R10 | freq=34800 | changed=34800 | 165860.1 ms
+[2025-08-13 08:38:15][INFO] BPE 112/200: LEA + R13 -> LEA¤R13 | freq=33868 | changed=33868 | 325493.1 ms
+[2025-08-13 08:40:29][INFO] BPE 113/200: ADD + RBP -> ADD¤RBP | freq=33653 | changed=33653 | 133898.2 ms
+[2025-08-13 08:43:52][INFO] BPE 114/200: XOR + RAX -> XOR¤RAX | freq=32440 | changed=32440 | 203349.1 ms
+[2025-08-13 08:46:37][INFO] BPE 115/200: YMMWORD + PTR -> YMMWORD¤PTR | freq=31460 | changed=31460 | 164652.9 ms
+[2025-08-13 08:49:29][INFO] BPE 116/200: TEST + RDX -> TEST¤RDX | freq=31298 | changed=31298 | 172250.1 ms
+[2025-08-13 08:52:19][INFO] BPE 117/200: CALL + ABORT -> CALL¤ABORT | freq=30837 | changed=30837 | 169802.3 ms
+[2025-08-13 08:55:15][INFO] BPE 118/200: LEA + R15 -> LEA¤R15 | freq=30817 | changed=30817 | 176044.0 ms
+[2025-08-13 08:58:07][INFO] BPE 119/200: CALL + MEMCPY -> CALL¤MEMCPY | freq=30154 | changed=30154 | 171550.0 ms
+[2025-08-13 09:01:10][INFO] BPE 120/200: CMP + EBX -> CMP¤EBX | freq=30137 | changed=30137 | 183100.2 ms
+[2025-08-13 09:04:04][INFO] BPE 121/200: SUB + RDX -> SUB¤RDX | freq=29387 | changed=29387 | 174557.9 ms
+[2025-08-13 09:07:04][INFO] BPE 122/200: ADD + EDX -> ADD¤EDX | freq=28994 | changed=28994 | 179766.9 ms
+[2025-08-13 09:10:05][INFO] BPE 123/200: TEST + RBP -> TEST¤RBP | freq=28417 | changed=28417 | 181471.1 ms
+[2025-08-13 09:12:53][INFO] BPE 124/200: TEST + EDX -> TEST¤EDX | freq=28295 | changed=28295 | 168011.1 ms
+[2025-08-13 09:15:40][INFO] BPE 125/200: CMP + EBP -> CMP¤EBP | freq=28009 | changed=28009 | 166607.2 ms
+[2025-08-13 09:18:44][INFO] BPE 126/200: MOVSXD + R8 -> MOVSXD¤R8 | freq=27319 | changed=27319 | 184002.7 ms
+[2025-08-13 09:21:32][INFO] BPE 127/200: LEA + ECX -> LEA¤ECX | freq=27154 | changed=27154 | 167941.2 ms
+[2025-08-13 09:24:40][INFO] BPE 128/200: XOR + R9D -> XOR¤R9D | freq=26949 | changed=26949 | 188367.0 ms
+[2025-08-13 09:27:35][INFO] BPE 129/200: XOR + R12D -> XOR¤R12D | freq=26321 | changed=26321 | 174118.2 ms
+[2025-08-13 09:30:35][INFO] BPE 130/200: TEST + EBP -> TEST¤EBP | freq=26212 | changed=26212 | 180180.2 ms
+[2025-08-13 09:33:26][INFO] BPE 131/200: MOV + R10D -> MOV¤R10D | freq=25163 | changed=25163 | 171684.7 ms
+[2025-08-13 09:36:18][INFO] BPE 132/200: TEST + ECX -> TEST¤ECX | freq=24798 | changed=24798 | 171662.7 ms
+[2025-08-13 09:39:03][INFO] BPE 133/200: XOR + R14D -> XOR¤R14D | freq=24790 | changed=24790 | 164820.3 ms
+[2025-08-13 09:44:13][INFO] BPE 134/200: XOR + RCX -> XOR¤RCX | freq=24499 | changed=24499 | 309894.8 ms
+[2025-08-13 09:46:25][INFO] BPE 135/200: CMP + ESI -> CMP¤ESI | freq=24274 | changed=24274 | 132277.1 ms
+[2025-08-13 09:49:48][INFO] BPE 136/200: SHL + RDX -> SHL¤RDX | freq=24215 | changed=24215 | 202979.3 ms
+[2025-08-13 09:52:33][INFO] BPE 137/200: SHR + EAX -> SHR¤EAX | freq=24162 | changed=24162 | 165007.6 ms
+[2025-08-13 09:55:27][INFO] BPE 138/200: SUB + RCX -> SUB¤RCX | freq=23992 | changed=23992 | 174408.2 ms
+[2025-08-13 09:58:11][INFO] BPE 139/200: MOVZX + EDI -> MOVZX¤EDI | freq=23789 | changed=23789 | 163437.8 ms
+[2025-08-13 10:01:08][INFO] BPE 140/200: MOVSD + XMM0 -> MOVSD¤XMM0 | freq=23643 | changed=23643 | 177501.3 ms
+[2025-08-13 10:03:54][INFO] BPE 141/200: CMP + RBP -> CMP¤RBP | freq=23628 | changed=23628 | 165368.8 ms
+[2025-08-13 10:06:40][INFO] BPE 142/200: SETNZ + AL -> SETNZ¤AL | freq=23531 | changed=23531 | 165781.1 ms
+[2025-08-13 10:09:20][INFO] BPE 143/200: SETZ + AL -> SETZ¤AL | freq=22968 | changed=22968 | 160086.5 ms
+[2025-08-13 10:12:07][INFO] BPE 144/200: XOR + R15D -> XOR¤R15D | freq=22800 | changed=22800 | 167324.5 ms
+[2025-08-13 10:15:00][INFO] BPE 145/200: TEST + R12 -> TEST¤R12 | freq=22416 | changed=22416 | 173394.1 ms
+[2025-08-13 10:17:50][INFO] BPE 146/200: CMP + EDI -> CMP¤EDI | freq=22374 | changed=22374 | 169185.1 ms
+[2025-08-13 10:20:33][INFO] BPE 147/200: TEST + RCX -> TEST¤RCX | freq=22281 | changed=22281 | 163117.1 ms
+[2025-08-13 10:23:30][INFO] BPE 148/200: MOV + CL -> MOV¤CL | freq=22276 | changed=22276 | 177114.1 ms
+[2025-08-13 10:26:17][INFO] BPE 149/200: SHR + RAX -> SHR¤RAX | freq=22273 | changed=22273 | 167546.2 ms
+[2025-08-13 10:29:11][INFO] BPE 150/200: TEST + EDI -> TEST¤EDI | freq=22217 | changed=22217 | 173899.8 ms
+[2025-08-13 10:32:06][INFO] BPE 151/200: CALL + FWRITE -> CALL¤FWRITE | freq=22120 | changed=22120 | 174558.8 ms
+[2025-08-13 10:35:07][INFO] BPE 152/200: XOR + R13D -> XOR¤R13D | freq=22019 | changed=22019 | 180628.5 ms
+[2025-08-13 10:37:51][INFO] BPE 153/200: CALL + RAX -> CALL¤RAX | freq=21879 | changed=21879 | 164339.3 ms
+[2025-08-13 10:40:47][INFO] BPE 154/200: CALL + LOG_ERR -> CALL¤LOG_ERR | freq=21864 | changed=21864 | 176048.1 ms
+[2025-08-13 10:43:33][INFO] BPE 155/200: TEST + EBX -> TEST¤EBX | freq=21566 | changed=21566 | 165618.7 ms
+[2025-08-13 10:48:38][INFO] BPE 156/200: TEST + R14 -> TEST¤R14 | freq=21448 | changed=21448 | 305443.1 ms
+[2025-08-13 10:50:50][INFO] BPE 157/200: SHL + EAX -> SHL¤EAX | freq=21426 | changed=21426 | 132376.5 ms
+[2025-08-13 10:54:15][INFO] BPE 158/200: MOVZX + R8D -> MOVZX¤R8D | freq=21377 | changed=21377 | 204376.9 ms
+[2025-08-13 10:57:06][INFO] BPE 159/200: MOV + R11 -> MOV¤R11 | freq=21344 | changed=21344 | 170889.7 ms
+[2025-08-13 11:00:05][INFO] BPE 160/200: SUB + EDX -> SUB¤EDX | freq=21230 | changed=21230 | 178890.1 ms
+[2025-08-13 11:02:53][INFO] BPE 161/200: CMP + RDI -> CMP¤RDI | freq=20893 | changed=20893 | 168873.8 ms
+[2025-08-13 11:05:40][INFO] BPE 162/200: ADD + R12 -> ADD¤R12 | freq=20756 | changed=20756 | 166597.3 ms
+[2025-08-13 11:08:23][INFO] BPE 163/200: CMP + RSI -> CMP¤RSI | freq=20683 | changed=20683 | 162983.5 ms
+[2025-08-13 11:11:16][INFO] BPE 164/200: TEST + R15 -> TEST¤R15 | freq=20002 | changed=20002 | 173238.8 ms
+[2025-08-13 11:14:24][INFO] BPE 165/200: CMP + DL -> CMP¤DL | freq=19791 | changed=19791 | 187291.3 ms
+[2025-08-13 11:17:02][INFO] BPE 166/200: MOVSXD + RSI -> MOVSXD¤RSI | freq=19454 | changed=19454 | 158462.5 ms
+[2025-08-13 11:19:53][INFO] BPE 167/200: CALL + MALLOC -> CALL¤MALLOC | freq=19226 | changed=19226 | 170927.0 ms
+[2025-08-13 11:22:45][INFO] BPE 168/200: TEST + DL -> TEST¤DL | freq=18571 | changed=18571 | 172306.9 ms
+[2025-08-13 11:25:33][INFO] BPE 169/200: MOV + R11D -> MOV¤R11D | freq=18420 | changed=18420 | 167198.9 ms
+[2025-08-13 11:28:36][INFO] BPE 170/200: ADD + EBP -> ADD¤EBP | freq=18361 | changed=18361 | 183931.9 ms
+[2025-08-13 11:31:22][INFO] BPE 171/200: MOVSX + EAX -> MOVSX¤EAX | freq=18229 | changed=18229 | 165754.1 ms
+[2025-08-13 11:35:10][INFO] BPE 172/200: CMP + WORD_PTR -> CMP¤WORD_PTR | freq=17900 | changed=17900 | 227891.9 ms
+[2025-08-13 11:37:56][INFO] BPE 173/200: SUB + ECX -> SUB¤ECX | freq=17890 | changed=17890 | 166381.6 ms
+[2025-08-13 11:41:00][INFO] BPE 174/200: CALL + MEMSET -> CALL¤MEMSET | freq=17762 | changed=17762 | 183731.4 ms
+[2025-08-13 11:43:53][INFO] BPE 175/200: MOVSX + ECX -> MOVSX¤ECX | freq=17664 | changed=17664 | 172750.1 ms
+[2025-08-13 11:47:04][INFO] BPE 176/200: TEST + R13 -> TEST¤R13 | freq=17465 | changed=17465 | 190827.9 ms
+[2025-08-13 11:50:09][INFO] BPE 177/200: ADD + R14 -> ADD¤R14 | freq=17309 | changed=17309 | 185105.1 ms
+[2025-08-13 11:54:59][INFO] BPE 178/200: CMP + R12 -> CMP¤R12 | freq=17305 | changed=17305 | 290277.5 ms
+[2025-08-13 11:56:57][INFO] BPE 179/200: ADD + EBX -> ADD¤EBX | freq=17216 | changed=17216 | 117749.9 ms
+[2025-08-13 12:00:07][INFO] BPE 180/200: MOVUPS + XMM0 -> MOVUPS¤XMM0 | freq=17193 | changed=17193 | 190376.2 ms
+[2025-08-13 12:02:54][INFO] BPE 181/200: ADD + R13 -> ADD¤R13 | freq=17006 | changed=17006 | 166438.8 ms
+[2025-08-13 12:05:29][INFO] BPE 182/200: ADD + R15 -> ADD¤R15 | freq=16962 | changed=16962 | 154859.8 ms
+[2025-08-13 12:08:03][INFO] BPE 183/200: TEST + ESI -> TEST¤ESI | freq=16848 | changed=16848 | 154009.4 ms
+[2025-08-13 12:10:35][INFO] BPE 184/200: CMP + R12D -> CMP¤R12D | freq=16182 | changed=16182 | 151883.9 ms
+[2025-08-13 12:13:09][INFO] BPE 185/200: PXOR + XMM0 -> PXOR¤XMM0 | freq=15829 | changed=15829 | 154515.4 ms
+[2025-08-13 12:15:45][INFO] BPE 186/200: MOVZX + EBX -> MOVZX¤EBX | freq=15619 | changed=15619 | 156273.9 ms
+[2025-08-13 12:18:22][INFO] BPE 187/200: SHR + ECX -> SHR¤ECX | freq=15492 | changed=15492 | 156910.1 ms
+[2025-08-13 12:21:04][INFO] BPE 188/200: ADD + ESI -> ADD¤ESI | freq=15344 | changed=15344 | 161802.0 ms
+[2025-08-13 12:23:45][INFO] BPE 189/200: TEST + CL -> TEST¤CL | freq=15297 | changed=15297 | 160980.2 ms
+[2025-08-13 12:26:39][INFO] BPE 190/200: OR + ECX -> OR¤ECX | freq=15251 | changed=15251 | 174401.8 ms
+[2025-08-13 12:29:33][INFO] BPE 191/200: MOVSX + EDX -> MOVSX¤EDX | freq=15101 | changed=15101 | 173524.6 ms
+[2025-08-13 12:32:20][INFO] BPE 192/200: OR + EDX -> OR¤EDX | freq=15057 | changed=15057 | 166987.2 ms
+[2025-08-13 12:35:20][INFO] BPE 193/200: SHL + RCX -> SHL¤RCX | freq=14960 | changed=14960 | 179919.9 ms
+[2025-08-13 12:38:16][INFO] BPE 194/200: MOVZX + R9D -> MOVZX¤R9D | freq=14820 | changed=14820 | 175749.4 ms
+[2025-08-13 12:41:07][INFO] BPE 195/200: TEST + R12D -> TEST¤R12D | freq=14726 | changed=14726 | 170815.8 ms
+[2025-08-13 12:43:54][INFO] BPE 196/200: CMP + CL -> CMP¤CL | freq=14678 | changed=14678 | 167108.8 ms
+[2025-08-13 12:46:56][INFO] BPE 197/200: MOVZX + EBP -> MOVZX¤EBP | freq=14653 | changed=14653 | 182691.0 ms
+[2025-08-13 12:49:56][INFO] BPE 198/200: AND + ESI -> AND¤ESI | freq=14556 | changed=14556 | 179269.1 ms
+[2025-08-13 12:52:48][INFO] BPE 199/200: CMP + R13 -> CMP¤R13 | freq=14401 | changed=14401 | 171949.1 ms
+[2025-08-13 12:56:56][INFO] BPE 200/200: POP + RCX -> POP¤RCX | freq=14396 | changed=14396 | 248278.9 ms
+[2025-08-13 12:56:56][INFO] BPE learned merges: 200
+[2025-08-13 12:56:59][INFO] Saved merge rules JSONL: .\bpe_output_v6\lexbpe_label_m200\merges.jsonl (200 steps)
+[2025-08-13 12:56:59][INFO] Counting vocab on train (variant m=200)...
+[2025-08-13 14:46:03][INFO] Vocab size (m=200): 79471
+[2025-08-13 15:07:35][INFO] Saved .\bpe_output_v6\lexbpe_label_m200\train_encoded.jsonl (237034 pairs, 43082633 instr). OOV rate=0.000000
+[2025-08-13 15:10:24][INFO] Saved .\bpe_output_v6\lexbpe_label_m200\val_encoded.jsonl (29629 pairs, 5439282 instr). OOV rate=0.000101
+[2025-08-13 15:13:10][INFO] Saved .\bpe_output_v6\lexbpe_label_m200\test_encoded.jsonl (29630 pairs, 5445883 instr). OOV rate=0.000096
+[2025-08-13 15:13:10][INFO] Samples saved (m=200): .\bpe_output_v6\lexbpe_label_m200\samples.txt
+[2025-08-13 15:13:11][INFO] QA report saved: .\bpe_output_v6\lexbpe_label_m200\qa_report.json | joined_ratio=0.1114 bad_punct=0 multi_join=0
+[2025-08-13 15:13:11][INFO] ==== Variant m=400 ====
+[2025-08-13 15:17:33][INFO] BPE 1/400: MOV + RAX -> MOV¤RAX | freq=2745200 | changed=2745200 | 200393.5 ms

@@ -1,0 +1,28 @@
+[2025-08-12 16:22:04][INFO] Logging initialized. level=INFO, log_file=.\logs\tokenize_instruction_label_v6.log
+[2025-08-12 16:22:13][INFO] Loaded .\scripts\dataset\train_raw_pairs.jsonl: 237034 items
+[2025-08-12 16:22:13][INFO] Loaded .\scripts\dataset\val_raw_pairs.jsonl: 29629 items
+[2025-08-12 16:22:15][INFO] Loaded .\scripts\dataset\test_raw_pairs.jsonl: 29630 items
+[2025-08-12 16:22:15][INFO] Loaded splits in 11.39s
+[2025-08-12 16:22:15][INFO] Building vocab from train (streaming, workers=8, chunk=20000)...
+[2025-08-12 16:23:03][INFO] Instruction corpus (streamed): 43082633 instructions
+[2025-08-12 16:23:03][INFO] Vocab size=133229 (special=2)
+[2025-08-12 16:23:03][INFO] Top tokens sample: CALL <SYM>:3449641, JZ <HEX>:1680537, JMP <HEX>:1650810, MOV RAX,QWORD_PTR[RBP+-<OFF>]:1370199, JNZ <HEX>:1113171
+[2025-08-12 16:23:03][INFO] Vocab built in 47.57s
+[2025-08-12 16:23:03][INFO] Encoding splits (instruction, workers=8)...
+[2025-08-12 16:53:13][INFO] Logging initialized. level=INFO, log_file=.\logs\tokenize_instruction_label_v6.log
+[2025-08-12 16:53:23][INFO] Loaded .\scripts\dataset\train_raw_pairs.jsonl: 237034 items
+[2025-08-12 16:53:23][INFO] Loaded .\scripts\dataset\val_raw_pairs.jsonl: 29629 items
+[2025-08-12 16:53:25][INFO] Loaded .\scripts\dataset\test_raw_pairs.jsonl: 29630 items
+[2025-08-12 16:53:25][INFO] Loaded splits in 12.02s
+[2025-08-12 16:53:25][INFO] Building vocab from train (streaming, workers=8, chunk=20000)...
+[2025-08-12 16:54:14][INFO] Instruction corpus (streamed): 43082633 instructions
+[2025-08-12 16:54:14][INFO] Vocab size=133229 (special=2)
+[2025-08-12 16:54:14][INFO] Top tokens sample: CALL <SYM>:3449641, JZ <HEX>:1680537, JMP <HEX>:1650810, MOV RAX,QWORD_PTR[RBP+-<OFF>]:1370199, JNZ <HEX>:1113171
+[2025-08-12 16:54:14][INFO] Vocab built in 48.49s
+[2025-08-12 16:54:14][INFO] Encoding splits (instruction, workers=8)...
+[2025-08-12 16:55:11][INFO] Saved .\bpe_output_v6\instruction_label\train_encoded.jsonl (237034 pairs, 43082633 instr). OOV rate=0.000000
+[2025-08-12 16:55:20][INFO] Saved .\bpe_output_v6\instruction_label\val_encoded.jsonl (29629 pairs, 5439282 instr). OOV rate=0.001484
+[2025-08-12 16:55:28][INFO] Saved .\bpe_output_v6\instruction_label\test_encoded.jsonl (29630 pairs, 5445883 instr). OOV rate=0.002237
+[2025-08-12 16:55:28][INFO] Saved merge rules JSONL (instruction): .\bpe_output_v6\instruction_label\merges.jsonl
+[2025-08-12 16:55:28][INFO] Samples saved: .\bpe_output_v6\instruction_label\samples.txt
+[2025-08-12 16:55:28][INFO] Done (instruction). Total time: 134.46s
